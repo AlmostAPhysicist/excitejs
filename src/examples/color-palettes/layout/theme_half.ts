@@ -6,7 +6,8 @@
 // (reading page, charts, controls, terminal, diff, code).
 
 import { ACCENTS, ACCENT_NAMES, SLOTS, SLOT_NAMES, SLOT_ROLES, slotOr, themes, type Palette, type Theme, type ThemeColors } from "../palette_settings.ts";
-import { MIXS, STEPS, contrast, derived, mix, okL, onColor, type RampStep } from "./color.ts";
+import { MIXS, STEPS, contrast, okL, onColor, type RampStep } from "./color.ts";
+import { shadeRows, type ShadeMode } from "./palette_data.ts";
 import { sampleCharts, shapesSVG } from "./charts.ts";
 import { metrics } from "./metrics.ts";
 import { accentName, shade_modes } from "./state.ts";
@@ -29,42 +30,12 @@ export function themeVars(m: ThemeColors): string {
 
 const SHADE_MODES = [["ramp", "Ramp 50–950"], ["tints", "Tints"], ["tones", "Tones"], ["shades", "Shades"]];
 
-// A palette's own neutral ramp, when it has one: the "base" row of its
-// official ramps, or its named neutrals for this theme
-function officialNeutrals(p: Palette, h: Theme): RampStep[] | null {
-    if (p.ramps && p.ramps.colors.base) return p.ramps.colors.base.map((x, i) => ({ s: p.ramps!.steps[i], hex: x }));
-    const named = p.neutrals && p.neutrals[h.key];
-    return named ? named.map(([s, hex]) => ({ s, hex })) : null;
-}
-
 export function shadesBlock(p: Palette, h: Theme): string {
-    const m = h.m, mode = shade_modes[p.id + h.key] || "ramp", ramps = p.ramps;
-    const neutral_src = m.tx2 || m.tx3 || m.tx!;
-    let rows: { n: string; tag?: string; list: RampStep[] }[] = [], head: (number | string)[];
+    const mode = (shade_modes[p.id + h.key] || "ramp") as ShadeMode, ramps = p.ramps;
+    const head: (number | string)[] = mode === "ramp" ? (ramps ? ramps.steps : STEPS) : MIXS.map(t => t ? Math.round(t * 100) + "%" : "base");
+    const rows = shadeRows(p, h, mode).map(r => ({ ...r, n: r.k === "neutral" ? "neutral" : accentName(r.k) }));
 
     const chip = (x: RampStep, label: string) => `<button class="sw${x.base ? " is-base" : ""}" data-hex="${x.hex}" style="background:${x.hex};color:${onColor(x.hex)}" title="${x.s ?? ""} ${x.hex}" aria-label="${label} ${x.s ?? ""} ${x.hex}${x.base ? " (official)" : ""}">${x.base ? `<b class="bt">${x.lab || "base"}</b>` : ""}<span><em>${typeof x.s === "string" ? x.s : x.hex.slice(1)}</em></span></button>`;
-
-    if (mode === "ramp") {
-        head = ramps ? ramps.steps : STEPS;
-        rows = (ramps ? ACCENTS : ACCENTS.filter(k => m[k])).map(k => ({
-            n: accentName(k),
-            list: ramps ? ramps.colors[k].map((x, i) => ({ s: ramps.steps[i], hex: x, base: ramps.steps[i] === ramps.base_step[h.kind] })) : derived(m[k]!),
-        }));
-        const off = officialNeutrals(p, h);
-        rows.push(off
-            ? {
-                n: "neutral", tag: "official", list: off.map(x => {
-                    const b = x.hex.toLowerCase() === m.bg!.toLowerCase(), t = x.hex.toLowerCase() === m.tx!.toLowerCase();
-                    return { ...x, base: b || t, lab: b ? "bg" : t ? "tx" : "" };
-                }),
-            }
-            : { n: "neutral", tag: "derived", list: derived(neutral_src) });
-    } else {
-        const target = ({ tints: "#FFFFFF", tones: "#8A8A8A", shades: "#000000" } as Record<string, string>)[mode];
-        head = MIXS.map(t => t ? Math.round(t * 100) + "%" : "base");
-        rows = ACCENTS.filter(k => m[k]).map(k => ({ n: accentName(k), list: MIXS.map((t, i) => ({ s: head[i], hex: mix(m[k]!, target, t), base: i === 0 })) }));
-        rows.push({ n: "neutral", tag: "from tx-2", list: MIXS.map((t, i) => ({ s: head[i], hex: mix(neutral_src, target, t), base: i === 0 })) });
-    }
 
     const tag = mode === "ramp" ? (ramps ? "official 50–950 ramp" : `derived in OKLCH from each ${p.custom ? "chosen" : "official"} color`)
         : mode === "tints" ? "mixed toward white" : mode === "tones" ? "mixed toward mid-gray" : "mixed toward black";

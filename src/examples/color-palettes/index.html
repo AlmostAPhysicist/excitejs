@@ -5,11 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Color Palettes</title>
+    <meta name="description" content="Calm, readable color schemes with light and dark themes. Every color on these pages is also published as JSON in colors/ and as plain text in colors/llms.txt.">
+    <!-- For scripts and AI agents: every palette's colors (all themes, ramps, tints, tones, shades, named colors) as data.
+         A page link like index.html#flexoki has its data at colors/flexoki.json. -->
+    <link rel="alternate" type="application/json" href="./colors/index.json" title="All palettes as JSON">
+    <link rel="alternate" type="text/plain" href="./colors/llms.txt" title="All palettes as plain text">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 </head>
 
 <body>
+    <noscript>
+        <p>Color Palettes. Every palette's colors are available without JavaScript:
+            <a href="./colors/index.json">colors/index.json</a> lists every palette,
+            <code>colors/&lt;id&gt;.json</code> holds one palette (for a link ending in <code>#flexoki</code>, fetch <a href="./colors/flexoki.json">colors/flexoki.json</a>),
+            and <a href="./colors/llms.txt">colors/llms.txt</a> is a plain-text overview.</p>
+    </noscript>
     <script type="module" src="./main.ts"></script>
 </body>
 

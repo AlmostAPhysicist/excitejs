@@ -4,6 +4,7 @@
 // protocol and fails on any runtime error or broken page:
 //   - every file in palettes/ shows up as a card and opens a working page
 //   - palette page controls: views, flavours, focus, full screen, CVD, shades, keys
+//   - palette page export (every format) and the published colors/ files
 //   - home: presets, weights, sorting, the picker
 //   - the editor: start from a palette, edit, generate, describe, and every
 //     export format (the CSS and JSON ones are imported back and compared)
@@ -131,6 +132,22 @@ await check("palette page controls", async () => {
     await key("ArrowRight");
     await sleep(300);
     return (await js("location.hash")) === "#tokyonight" ? null : "→ should open the next palette";
+});
+
+await check("palette page export and published colors/", async () => {
+    await go("catppuccin");
+    await click("#p-export");
+    const formats = await js(`[...document.querySelectorAll("#p-exp-fmt [data-f]")].map(b => b.dataset.f)`);
+    for (const f of formats) {
+        await click(`#p-exp-fmt [data-f="${f}"]`);
+        if (!(await js(`document.getElementById("p-exp-out").value.includes("#EFF1F5")`))) return `${f} export lacks the Latte background`;
+    }
+    const pub = await js(`(async () => {
+        const d = await (await fetch("colors/catppuccin.json")).json(), i = await (await fetch("colors/index.json")).json(), t = await (await fetch("colors/llms.txt")).text();
+        return d.themes.length === 4 && d.themes[0].ramp.colors.red && d.themes[0].tints.red.length === 9 && i.palettes.length > 1 && t.includes("Catppuccin")
+            && JSON.parse(document.getElementById("palette-data").textContent).id === "catppuccin";
+    })()`);
+    return pub ? null : "colors/ files or the page's palette-data are incomplete";
 });
 
 await check("home: ranking, sorting, picker", async () => {

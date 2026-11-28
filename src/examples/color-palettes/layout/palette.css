@@ -171,3 +171,4 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 48px; color: var
 .toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%) translateY(8px); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 9px; font: 500 13px var(--mono); opacity: 0; pointer-events: none; transition: opacity .15s, transform .15s; z-index: 50; }
 .toast.on { opacity: 1; transform: translateX(-50%) translateY(0); }
 @media (prefers-reduced-motion: reduce) { .toast, .pcard, .switch input, .switch input::after { transition: none; } }
+.p-use{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:13px}.p-use .btn[aria-pressed="true"]{border-color:var(--ink)}#p-io .io{margin:0 0 20px}

@@ -16,7 +16,8 @@ import { deltaESim, okL } from "./color.ts";
 import { sampleCharts, shapesSVG, spreadSVG, wheelSVG } from "./charts.ts";
 import { grade, metrics, modeMetrics, score } from "./metrics.ts";
 import { ThemeHalf, themeVars, wireShades } from "./theme_half.ts";
-import { accentName, all_flavours, app, bar, cvd, flash, focus_key, go, page, reducedMotion, selectHTML, tierChip, view, type View } from "./state.ts";
+import { paletteData, toCSS, toJSON, toTokens } from "./palette_data.ts";
+import { accentName, all_flavours, app, bar, cvd, esc, flash, focus_key, go, page, reducedMotion, selectHTML, tierChip, view, type View } from "./state.ts";
 
 const CVD_NAMES: Record<string, string> = { deutan: "Deuteranopia", protan: "Protanopia", tritan: "Tritanopia", gray: "Grayscale" };
 
@@ -185,11 +186,72 @@ export function PalettePage(p: Palette): Reactor[] {
   <a class="btn" href="#${prev.id}" data-go="${prev.id}" aria-label="Previous palette: ${prev.name}">←</a><a class="btn" href="#${next.id}" data-go="${next.id}" aria-label="Next palette: ${next.name}">→</a>`;
     app.innerHTML = `<div class="wrap"><div class="p-head">
    <div><span class="label">Palette ${i + 1} of ${PALETTES.length}</span><h1 style="margin-top:6px">${p.name}</h1>${p.description ? `<p class="desc">${p.description}</p>` : ""}<p class="byline">${[p.by, p.year, p.license].filter(Boolean).join(" · ")}</p>${p.why ? `<p class="why">${p.why}</p>` : ""}</div>
-   <div class="facts"><div><span class="label">Basis</span><span>${tierChip(p)}</span></div>${p.method ? `<div><span class="label">Method</span><span>${p.method}</span></div>` : ""}<div><span class="label">Variants</span><span>${p.variants}</span></div><div><span class="label">Weighted score</span><span class="mono">${score(p).toFixed(0)} / 100 <a href="#" data-go="" style="font-family:var(--body);font-size:12.5px">adjust weights</a></span></div>${p.url ? `<div><span class="label">Source</span><a href="${p.url}" target="_blank" rel="noopener">${p.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a></div>` : ""}</div></div></div>
+   <div class="facts"><div><span class="label">Basis</span><span>${tierChip(p)}</span></div>${p.method ? `<div><span class="label">Method</span><span>${p.method}</span></div>` : ""}<div><span class="label">Variants</span><span>${p.variants}</span></div><div><span class="label">Weighted score</span><span class="mono">${score(p).toFixed(0)} / 100 <a href="#" data-go="" style="font-family:var(--body);font-size:12.5px">adjust weights</a></span></div>${p.url ? `<div><span class="label">Source</span><a href="${p.url}" target="_blank" rel="noopener">${p.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</a></div>` : ""}<div><span class="label">Use these colors</span><span class="p-use"><button class="btn" id="p-export" aria-expanded="false" aria-controls="p-io">Export…</button><a href="${dataUrl(p)}" target="_blank" rel="noopener" type="application/json">JSON link</a></span></div></div></div><div id="p-io"></div></div>
   ${paletteBodyHTML(p)}`;
     const reactors = wireBody(p);
     (document.getElementById("jump") as HTMLSelectElement).onchange = e => go((e.target as HTMLSelectElement).value);
+    wireExport(p);
     return reactors;
+}
+
+//// Export: every color on the page (all flavours, ramps, tints, tones,
+//// shades, extra named colors) as JSON, CSS, Tailwind or design tokens.
+//// The same JSON is published next to the page at colors/<id>.json.
+
+// The published JSON for a palette, relative to this page
+const dataUrl = (p: Palette) => `colors/${p.id}.json`;
+
+const PAGE_EXPORTS: Record<string, [string, (p: Palette) => string, string, string]> = {
+    json: ["JSON", p => toJSON(paletteData(p)), "json", "Everything on this page: every theme and flavour, base slots with their roles and the palette's own names, accents, the 50–950 ramps, tints, tones, shades and the extra named colors."],
+    css: ["CSS variables", p => toCSS(paletteData(p)), "css", "Custom properties: the light theme on :root, the dark one under prefers-color-scheme, and every theme under [data-theme=\"key\"]. Use them as var(--red-600)."],
+    tailwind: ["Tailwind v4", p => toCSS(paletteData(p), true), "css", "The CSS variables plus an @theme block, so every color is a Tailwind utility (bg-bg, text-tx, text-red-600, border-ui …)."],
+    tokens: ["Design tokens", p => toTokens(paletteData(p)), "tokens.json", "W3C Design Tokens (DTCG) format, one group per theme, for tools such as Style Dictionary and Tokens Studio."],
+};
+let export_fmt = "json";
+
+function drawExport(p: Palette): void {
+    const el = document.getElementById("p-io")!, [label, make, ext, note] = PAGE_EXPORTS[export_fmt];
+    const file = `${p.id}.${ext}`, link = new URL(dataUrl(p), location.href).href;
+    el.innerHTML = `<div class="io"><div class="io-top"><div class="seg" id="p-exp-fmt">${Object.entries(PAGE_EXPORTS).map(([k, [n]]) => `<button data-f="${k}" aria-pressed="${k === export_fmt}">${n}</button>`).join("")}</div><span class="sp"></span><button class="btn" id="p-exp-save">Download ${esc(file)}</button><button class="btn primary" id="p-exp-copy">Copy</button></div>
+   <p class="io-note">${note} Also published at <a href="${esc(link)}" target="_blank" rel="noopener">${esc(link)}</a>, so code and AI agents can fetch it from the link alone (all palettes: <a href="colors/index.json" target="_blank" rel="noopener">colors/index.json</a>, plain text: <a href="colors/llms.txt" target="_blank" rel="noopener">colors/llms.txt</a>).</p>
+   <textarea id="p-exp-out" readonly spellcheck="false" aria-label="${esc(p.name)} as ${esc(label)}">${esc(make(p))}</textarea></div>`;
+    (document.getElementById("p-exp-fmt") as HTMLElement).onclick = e => {
+        const b = (e.target as HTMLElement).closest("button");
+        if (b) { export_fmt = b.dataset.f!; drawExport(p); }
+    };
+    const out = document.getElementById("p-exp-out") as HTMLTextAreaElement;
+    (document.getElementById("p-exp-save") as HTMLElement).onclick = () => {
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([out.value], { type: "text/plain" }));
+        a.download = file;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+    (document.getElementById("p-exp-copy") as HTMLElement).onclick = () => {
+        const fallback = () => { out.focus(); out.select(); flash("Selected; press Ctrl/Cmd+C to copy"); };
+        try { navigator.clipboard.writeText(out.value).then(() => flash("Copied " + label), fallback); } catch (_) { fallback(); }
+    };
+}
+
+function wireExport(p: Palette): void {
+    const btn = document.getElementById("p-export")!;
+    btn.onclick = () => {
+        const open = btn.getAttribute("aria-expanded") !== "true";
+        btn.setAttribute("aria-expanded", String(open));
+        btn.setAttribute("aria-pressed", String(open));
+        if (open) drawExport(p);
+        else document.getElementById("p-io")!.innerHTML = "";
+    };
+    // The page's colors as data, for scripts and agents reading the live DOM
+    let data = document.getElementById("palette-data");
+    if (!data) {
+        data = document.createElement("script");
+        data.id = "palette-data";
+        (data as HTMLScriptElement).type = "application/json";
+        document.head.append(data);
+    }
+    data.textContent = JSON.stringify(paletteData(p));
+    data.dataset.src = dataUrl(p);
 }
 
 //// Global listeners (installed once)

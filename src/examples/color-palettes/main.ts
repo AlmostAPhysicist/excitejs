@@ -67,6 +67,7 @@ Reactor(() => {
     current = p ? p.id : id === "create" ? "create" : "";
     focus_key._value = null;
     page.palette = null;
+    document.getElementById("palette-data")?.remove(); // a palette page puts its colors back
 
     const reactors = p ? PalettePage(p) : id === "create" ? CreatePage() : HomePage();
 

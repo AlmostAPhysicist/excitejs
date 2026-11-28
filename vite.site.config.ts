@@ -1,5 +1,6 @@
 import { defineConfig } from "vite";
 import { resolve } from "node:path";
+import { colorPaletteData } from "./scripts/color_palette_data";
 
 export default defineConfig({
     // 1. If you want the site to be at the root of your repo
@@ -9,6 +10,9 @@ export default defineConfig({
     // 2. Use "./" for base. This is the "magic" fix that solves
     // the ERR_FILE_NOT_FOUND issue locally and on GH Pages.
     base: "./",
+
+    // publishes the color palettes as JSON / text next to their page
+    plugins: [colorPaletteData()],
 
     build: {
         outDir: resolve(__dirname, "dist-site"),
