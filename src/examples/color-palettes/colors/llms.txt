@@ -1,0 +1,133 @@
+# Color Palettes
+
+> Calm, readable color schemes with light and dark themes. Every color shown on the palette pages is published here as plain data.
+
+Each palette has a JSON file with every theme (flavours included): base slots, accents, the 50–950 ramp for every accent and a neutral,
+tints, tones and shades (mixed toward white, mid-gray and black), and the palette's own extra named colors.
+Slots: bg = page, bg-2 = panels, ui = borders, ui-2 = hover, ui-3 = active, tx-3 = faint text, tx-2 = muted text, tx = text.
+
+- Index of all palettes: ./colors/index.json
+- One palette: ./colors/<id>.json (e.g. ./colors/flexoki.json)
+- Palette page for people: ./index.html#<id>
+
+## Flexoki (id "flexoki")
+
+Inky, paper-warm colors for prose and code, derived in Oklab. Steph Ango · 2023 · MIT https://stephango.com/flexoki
+JSON: ./colors/flexoki.json
+
+- Light (light, key "light"): bg #FFFCF0, bg-2 #F2F0E5, ui #E6E4D9, ui-2 #DAD8CE, ui-3 #CECDC3, tx-3 #B7B5AC, tx-2 #6F6E69, tx #100F0F; red #AF3029, orange #BC5215, yellow #AD8301, green #66800B, cyan #24837B, blue #205EA6, purple #5E409D, magenta #A02F6F
+- Dark (dark, key "dark"): bg #100F0F, bg-2 #1C1B1A, ui #282726, ui-2 #343331, ui-3 #403E3C, tx-3 #575653, tx-2 #878580, tx #CECDC3; red #D14D41, orange #DA702C, yellow #D0A215, green #879A39, cyan #3AA99F, blue #4385BE, purple #8B7EC8, magenta #CE5D97
+
+## Solarized (id "solarized")
+
+The original color-science scheme: sixteen colors, mirrored light and dark. Ethan Schoonover · 2011 · MIT https://ethanschoonover.com/solarized/
+JSON: ./colors/solarized.json
+
+- Light (light, key "light"): bg #FDF6E3, bg-2 #EEE8D5, tx-3 #93A1A1, tx-2 #657B83, tx #586E75; red #DC322F, orange #CB4B16, yellow #B58900, green #859900, cyan #2AA198, blue #268BD2, purple #6C71C4, magenta #D33682
+- Dark (dark, key "dark"): bg #002B36, bg-2 #073642, tx-3 #586E75, tx-2 #839496, tx #93A1A1; red #DC322F, orange #CB4B16, yellow #B58900, green #859900, cyan #2AA198, blue #268BD2, purple #6C71C4, magenta #D33682
+
+## Selenized (id "selenized")
+
+Solarized redesigned for higher contrast and clearer accents. Jan Warchoł · 2017–2020 · MIT https://github.com/jan-warchol/selenized
+JSON: ./colors/selenized.json
+
+- Light (light, key "light"): bg #FBF3DB, bg-2 #ECE3CC, ui-3 #D5CDB6, tx-3 #909995, tx-2 #53676D, tx #3A4D53; red #D2212D, orange #C25D1E, yellow #AD8900, green #489100, cyan #009C8F, blue #0072D4, purple #8762C6, magenta #CA4898
+- White (light, key "white"): bg #FFFFFF, bg-2 #EBEBEB, ui-3 #CDCDCD, tx-3 #878787, tx-2 #474747, tx #282828; red #D6000C, orange #D04A00, yellow #C49700, green #1D9700, cyan #00AD9C, blue #0064E4, purple #7F51D6, magenta #DD0F9D
+- Dark (dark, key "dark"): bg #103C48, bg-2 #184956, ui-3 #2D5B69, tx-3 #72898F, tx-2 #ADBCBC, tx #CAD8D9; red #FA5750, orange #ED8649, yellow #DBB32D, green #75B938, cyan #41C7B9, blue #4695F7, purple #AF88EB, magenta #F275BE
+- Black (dark, key "black"): bg #181818, bg-2 #252525, ui-3 #3B3B3B, tx-3 #777777, tx-2 #B9B9B9, tx #DEDEDE; red #ED4A46, orange #E67F43, yellow #DBB32D, green #70B433, cyan #3FC5B7, blue #368AEB, purple #A580E2, magenta #EB6EB7
+
+## Modus Themes (id "modus")
+
+WCAG AAA throughout: at least 7:1 contrast for every text pairing. Protesilaos Stavrou · 2019 · GPL-3.0 https://protesilaos.com/emacs/modus-themes
+JSON: ./colors/modus.json
+
+- Operandi (light, key "light"): bg #FFFFFF, bg-2 #F2F2F2, ui #E0E0E0, ui-2 #C4C4C4, ui-3 #9F9F9F, tx-2 #595959, tx #000000; red #A60000, orange #8A290F, yellow #6F5500, green #006800, cyan #005E8B, blue #0031A9, purple #531AB6, magenta #8F0075
+- Operandi Tinted (light, key "otinted"): bg #FBF7F0, bg-2 #EFE9DD, ui #DFD5CF, ui-2 #C9B9B0, ui-3 #9F9690, tx-2 #595959, tx #000000; red #A60000, orange #8A290F, yellow #6D5000, green #006300, cyan #00598B, blue #0031A9, purple #531AB6, magenta #8F0075
+- Vivendi (dark, key "dark"): bg #000000, bg-2 #1E1E1E, ui #303030, ui-2 #535353, ui-3 #646464, tx-2 #989898, tx #FFFFFF; red #FF5F59, orange #DB7B5F, yellow #D0BC00, green #44BC44, cyan #00D3D0, blue #2FAFFF, purple #B6A0FF, magenta #F78FE7
+- Vivendi Tinted (dark, key "vtinted"): bg #0D0E1C, bg-2 #1D2235, ui #2B3045, ui-2 #4A4F69, ui-3 #61647A, tx-2 #989898, tx #FFFFFF; red #FF5F59, orange #DB8B3F, yellow #D0BC00, green #44BC44, cyan #00D3D0, blue #2FAFFF, purple #B6A0FF, magenta #F78FE7
+
+## Everforest (id "everforest")
+
+Muted forest greens and warm text, in three contrast levels. sainnhe · 2019 · MIT https://github.com/sainnhe/everforest
+JSON: ./colors/everforest.json
+
+- Light Medium (light, key "light"): bg #FDF6E3, bg-2 #F4F0D9, ui #EFEBD4, ui-2 #E6E2CC, ui-3 #E0DCC7, tx-3 #A6B0A0, tx-2 #829181, tx #5C6A72; red #F85552, orange #F57D26, yellow #DFA000, green #8DA101, cyan #35A77C, blue #3A94C5, purple #DF69BA
+- Light Hard (light, key "lhard"): bg #FFFBEF, bg-2 #F8F5E4, ui #F2EFDF, ui-2 #EDEADA, ui-3 #E8E5D5, tx-3 #A6B0A0, tx-2 #829181, tx #5C6A72; red #F85552, orange #F57D26, yellow #DFA000, green #8DA101, cyan #35A77C, blue #3A94C5, purple #DF69BA
+- Light Soft (light, key "lsoft"): bg #F3EAD3, bg-2 #EAE4CA, ui #E5DFC5, ui-2 #DDD8BE, ui-3 #D8D3BA, tx-3 #A6B0A0, tx-2 #829181, tx #5C6A72; red #F85552, orange #F57D26, yellow #DFA000, green #8DA101, cyan #35A77C, blue #3A94C5, purple #DF69BA
+- Dark Soft (dark, key "dsoft"): bg #333C43, bg-2 #3A464C, ui #434F55, ui-2 #4D5960, ui-3 #555F66, tx-3 #7A8478, tx-2 #9DA9A0, tx #D3C6AA; red #E67E80, orange #E69875, yellow #DBBC7F, green #A7C080, cyan #83C092, blue #7FBBB3, purple #D699B6
+- Dark Medium (dark, key "dark"): bg #2D353B, bg-2 #343F44, ui #3D484D, ui-2 #475258, ui-3 #4F585E, tx-3 #7A8478, tx-2 #9DA9A0, tx #D3C6AA; red #E67E80, orange #E69875, yellow #DBBC7F, green #A7C080, cyan #83C092, blue #7FBBB3, purple #D699B6
+- Dark Hard (dark, key "dhard"): bg #272E33, bg-2 #2E383C, ui #374145, ui-2 #414B50, ui-3 #495156, tx-3 #7A8478, tx-2 #9DA9A0, tx #D3C6AA; red #E67E80, orange #E69875, yellow #DBBC7F, green #A7C080, cyan #83C092, blue #7FBBB3, purple #D699B6
+
+## Gruvbox (id "gruvbox")
+
+Warm, earthy retro colors that stay distinguishable. Pavel Pertsev · 2012 · MIT https://github.com/morhetz/gruvbox
+JSON: ./colors/gruvbox.json
+
+- Light Medium (light, key "light"): bg #FBF1C7, bg-2 #EBDBB2, ui #D5C4A1, ui-2 #BDAE93, ui-3 #A89984, tx-3 #928374, tx-2 #7C6F64, tx #3C3836; red #9D0006, orange #AF3A03, yellow #B57614, green #79740E, cyan #427B58, blue #076678, purple #8F3F71
+- Light Hard (light, key "lhard"): bg #F9F5D7, bg-2 #EBDBB2, ui #D5C4A1, ui-2 #BDAE93, ui-3 #A89984, tx-3 #928374, tx-2 #7C6F64, tx #3C3836; red #9D0006, orange #AF3A03, yellow #B57614, green #79740E, cyan #427B58, blue #076678, purple #8F3F71
+- Light Soft (light, key "lsoft"): bg #F2E5BC, bg-2 #EBDBB2, ui #D5C4A1, ui-2 #BDAE93, ui-3 #A89984, tx-3 #928374, tx-2 #7C6F64, tx #3C3836; red #9D0006, orange #AF3A03, yellow #B57614, green #79740E, cyan #427B58, blue #076678, purple #8F3F71
+- Dark Soft (dark, key "dsoft"): bg #32302F, bg-2 #3C3836, ui #504945, ui-2 #665C54, ui-3 #7C6F64, tx-3 #928374, tx-2 #A89984, tx #EBDBB2; red #FB4934, orange #FE8019, yellow #FABD2F, green #B8BB26, cyan #8EC07C, blue #83A598, purple #D3869B
+- Dark Medium (dark, key "dark"): bg #282828, bg-2 #3C3836, ui #504945, ui-2 #665C54, ui-3 #7C6F64, tx-3 #928374, tx-2 #A89984, tx #EBDBB2; red #FB4934, orange #FE8019, yellow #FABD2F, green #B8BB26, cyan #8EC07C, blue #83A598, purple #D3869B
+- Dark Hard (dark, key "dhard"): bg #1D2021, bg-2 #3C3836, ui #504945, ui-2 #665C54, ui-3 #7C6F64, tx-3 #928374, tx-2 #A89984, tx #EBDBB2; red #FB4934, orange #FE8019, yellow #FABD2F, green #B8BB26, cyan #8EC07C, blue #83A598, purple #D3869B
+
+## Kanagawa (id "kanagawa")
+
+Dim, desaturated tones from Hokusai's Great Wave. Tommaso Laurenzi (rebelot) · 2021 · MIT https: //github.com/rebelot/kanagawa.nvim
+JSON: ./colors/kanagawa.json
+
+- Lotus (light, key "light"): bg #F2ECBC, bg-2 #E7DBA0, ui #E5DDB0, ui-2 #DCD5AC, ui-3 #D5CEA3, tx-3 #8A8980, tx-2 #716E61, tx #545464; red #C84053, orange #CC6D00, yellow #77713F, green #6F894E, cyan #597B75, blue #4D699B, purple #624C83, magenta #B35B79
+- Wave (dark, key "dark"): bg #1F1F28, bg-2 #16161D, ui #2A2A37, ui-2 #363646, ui-3 #54546D, tx-3 #727169, tx-2 #C8C093, tx #DCD7BA; red #E46876, orange #FFA066, yellow #E6C384, green #98BB6C, cyan #7AA89F, blue #7E9CD8, purple #957FB8, magenta #D27E99
+- Dragon (dark, key "dragon"): bg #181616, bg-2 #12120F, ui #282727, ui-2 #393836, ui-3 #625E5A, tx-3 #737C73, tx-2 #A6A69C, tx #C5C9C5; red #C4746E, orange #B6927B, yellow #C4B28A, green #87A987, cyan #8EA4A2, blue #8BA4B0, purple #8992A7, magenta #A292A3
+
+## Rosé Pine (id "rosepine")
+
+Soft, low-contrast hues, each with a documented job. Rosé Pine community · 2020 · MIT https://rosepinetheme.com/palette/
+JSON: ./colors/rosepine.json
+
+- Dawn (light, key "light"): bg #FAF4ED, bg-2 #FFFAF3, ui #F2E9E1, ui-2 #DFDAD9, ui-3 #CECACD, tx-3 #9893A5, tx-2 #797593, tx #464261; red #B4637A, orange #D7827E, yellow #EA9D34, cyan #56949F, blue #286983, purple #907AA9
+- Moon (dark, key "moon"): bg #232136, bg-2 #2A273F, ui #393552, ui-2 #44415A, ui-3 #56526E, tx-3 #6E6A86, tx-2 #908CAA, tx #E0DEF4; red #EB6F92, orange #EA9A97, yellow #F6C177, cyan #9CCFD8, blue #3E8FB0, purple #C4A7E7
+- Main (dark, key "dark"): bg #191724, bg-2 #1F1D2E, ui #26233A, ui-2 #403D52, ui-3 #524F67, tx-3 #6E6A86, tx-2 #908CAA, tx #E0DEF4; red #EB6F92, orange #EBBCBA, yellow #F6C177, cyan #9CCFD8, blue #31748F, purple #C4A7E7
+
+## Catppuccin (id "catppuccin")
+
+Soothing pastels in four flavours, with the widest app support. Catppuccin org · 2021 · MIT https://catppuccin.com/palette/
+JSON: ./colors/catppuccin.json
+
+- Latte (light, key "light"): bg #EFF1F5, bg-2 #E6E9EF, ui #CCD0DA, ui-2 #BCC0CC, ui-3 #ACB0BE, tx-3 #8C8FA1, tx-2 #6C6F85, tx #4C4F69; red #D20F39, orange #FE640B, yellow #DF8E1D, green #40A02B, cyan #179299, blue #1E66F5, purple #8839EF, magenta #EA76CB
+- Frappé (dark, key "frappe"): bg #303446, bg-2 #292C3C, ui #414559, ui-2 #51576D, ui-3 #626880, tx-3 #838BA7, tx-2 #A5ADCE, tx #C6D0F5; red #E78284, orange #EF9F76, yellow #E5C890, green #A6D189, cyan #81C8BE, blue #8CAAEE, purple #CA9EE6, magenta #F4B8E4
+- Macchiato (dark, key "macchiato"): bg #24273A, bg-2 #1E2030, ui #363A4F, ui-2 #494D64, ui-3 #5B6078, tx-3 #8087A2, tx-2 #A5ADCB, tx #CAD3F5; red #ED8796, orange #F5A97F, yellow #EED49F, green #A6DA95, cyan #8BD5CA, blue #8AADF4, purple #C6A0F6, magenta #F5BDE6
+- Mocha (dark, key "dark"): bg #1E1E2E, bg-2 #181825, ui #313244, ui-2 #45475A, ui-3 #585B70, tx-3 #7F849C, tx-2 #A6ADC8, tx #CDD6F4; red #F38BA8, orange #FAB387, yellow #F9E2AF, green #A6E3A1, cyan #94E2D5, blue #89B4FA, purple #CBA6F7, magenta #F5C2E7
+
+## Tokyo Night (id "tokyonight")
+
+Neon-city indigos with bright, slightly cool accents. enkia; Neovim port by folke · 2020 · Apache-2.0 / MIT https://github.com/folke/tokyonight.nvim
+JSON: ./colors/tokyonight.json
+
+- Day (light, key "light"): bg #E1E2E7, bg-2 #D0D5E3, ui #C4C8DA, ui-2 #A8AECB, ui-3 #A1A6C5, tx-3 #848CB5, tx-2 #6172B0, tx #3760BF; red #F52A65, orange #B15C00, yellow #8C6C3E, green #587539, cyan #007197, blue #2E7DE9, purple #7847BD, magenta #9854F1
+- Storm (dark, key "storm"): bg #24283B, bg-2 #1F2335, ui #292E42, ui-2 #3B4261, ui-3 #414868, tx-3 #565F89, tx-2 #A9B1D6, tx #C0CAF5; red #F7768E, orange #FF9E64, yellow #E0AF68, green #9ECE6A, cyan #7DCFFF, blue #7AA2F7, purple #9D7CD8, magenta #BB9AF7
+- Moon (dark, key "moon"): bg #222436, bg-2 #1E2030, ui #2F334D, ui-2 #3B4261, ui-3 #444A73, tx-3 #636DA6, tx-2 #828BB8, tx #C8D3F5; red #FF757F, orange #FF966C, yellow #FFC777, green #C3E88D, cyan #86E1FC, blue #82AAFF, purple #C099FF, magenta #FCA7EA
+- Night (dark, key "dark"): bg #1A1B26, bg-2 #16161E, ui #292E42, ui-2 #3B4261, ui-3 #414868, tx-3 #565F89, tx-2 #A9B1D6, tx #C0CAF5; red #F7768E, orange #FF9E64, yellow #E0AF68, green #9ECE6A, cyan #7DCFFF, blue #7AA2F7, purple #9D7CD8, magenta #BB9AF7
+
+## Nord (id "nord")
+
+Arctic, north-bluish: sixteen low-saturation colors. Arctic Ice Studio (Sven Greb) · 2016 · MIT https://www.nordtheme.com/docs/colors-and-palettes
+JSON: ./colors/nord.json
+
+- Bright Ambiance (light, key "light"): bg #ECEFF4, bg-2 #E5E9F0, ui #D8DEE9, tx-3 #4C566A, tx-2 #3B4252, tx #2E3440; red #BF616A, orange #D08770, yellow #EBCB8B, green #A3BE8C, cyan #88C0D0, blue #5E81AC, purple #B48EAD
+- Dark Ambiance (dark, key "dark"): bg #2E3440, bg-2 #3B4252, ui #434C5E, ui-2 #4C566A, tx-2 #E5E9F0, tx #D8DEE9; red #BF616A, orange #D08770, yellow #EBCB8B, green #A3BE8C, cyan #88C0D0, blue #5E81AC, purple #B48EAD
+
+## Alabaster (id "alabaster")
+
+Minimal highlighting: color only where it carries meaning. Nikita Prokopov (tonsky) · 2018 · MIT https://github.com/tonsky/sublime-scheme-alabaster
+JSON: ./colors/alabaster.json
+
+- Light (light, key "light"): bg #F7F7F7, bg-2 #F0F0F0, ui #E0E0E0, ui-2 #BFDBFE, tx-3 #777777, tx #000000; red #AA3731, orange #FFBC5D, green #448C27, cyan #007ACC, blue #325CC0, purple #7A3E9D
+- Dark (dark, key "dark"): bg #0E1415, bg-2 #1A2223, ui #293334, tx-3 #708B8D, tx #CECECE; red #CC3333, orange #CD974B, yellow #DFDF8E, green #95CB82, blue #71ADE7, purple #CC8BC9
+
+## Hubble (id "hubble")
+
+Warm cream paper and cool slate panels, with clear mid-chroma accents. Aryan
+JSON: ./colors/hubble.json
+
+- Light (light, key "light"): bg #FEFAF1, bg-2 #EAEEF7, ui #E0E4ED, ui-2 #D6DAE4, ui-3 #CDD1DA, tx-3 #96999F, tx-2 #46494F, tx #1B1F29; red #BC443B, orange #E9914A, yellow #EECB2F, green #4E9F48, cyan #30B7B6, blue #557CB6, purple #7D49CB, magenta #C2388F
+- Dark (dark, key "dark"): bg #16130D, bg-2 #181B21, ui #1F2228, ui-2 #252830, ui-3 #2C2F36, tx-3 #555960, tx-2 #8F929A, tx #D2D7E5; red #CA5146, orange #C67828, yellow #D8B844, green #44833E, cyan #6CAAA8, blue #598AD2, purple #894FDF, magenta #C2388F

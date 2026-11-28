@@ -1,0 +1,2575 @@
+{
+  "id": "catppuccin",
+  "name": "Catppuccin",
+  "description": "Soothing pastels in four flavours, with the widest app support.",
+  "author": "Catppuccin org",
+  "year": "2021",
+  "license": "MIT",
+  "source": "https://catppuccin.com/palette/",
+  "notes": "Base slots run lightest-to-darkest in light themes (bg = page, bg-2 = panels, ui = borders, ui-2 = hover, ui-3 = active, tx-3 = faint text, tx-2 = muted text, tx = text). `label` is the palette's own name for a slot. Ramps are keyed by step (50 lightest … 950 darkest, or the palette's own names). tints / tones / shades list the color mixed in sRGB toward white / #8A8A8A / black by each of `mix_amounts` (index 0 is the color itself). base → bg, mantle → bg-2, surface0–2 → ui slots, overlay1 → tx-3, subtext0 → tx-2. Accents: peach → orange, teal → cyan, mauve → purple, pink → magenta. The other six accents are listed under each flavour.",
+  "mix_amounts": [
+    0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "themes": [
+    {
+      "key": "light",
+      "name": "Latte",
+      "kind": "light",
+      "base": {
+        "bg": {
+          "hex": "#EFF1F5",
+          "slot": "bg",
+          "role": "page"
+        },
+        "bg-2": {
+          "hex": "#E6E9EF",
+          "slot": "bg2",
+          "role": "panels"
+        },
+        "ui": {
+          "hex": "#CCD0DA",
+          "slot": "ui",
+          "role": "borders"
+        },
+        "ui-2": {
+          "hex": "#BCC0CC",
+          "slot": "ui2",
+          "role": "hover"
+        },
+        "ui-3": {
+          "hex": "#ACB0BE",
+          "slot": "ui3",
+          "role": "active"
+        },
+        "tx-3": {
+          "hex": "#8C8FA1",
+          "slot": "tx3",
+          "role": "faint"
+        },
+        "tx-2": {
+          "hex": "#6C6F85",
+          "slot": "tx2",
+          "role": "muted"
+        },
+        "tx": {
+          "hex": "#4C4F69",
+          "slot": "tx",
+          "role": "text"
+        }
+      },
+      "accents": {
+        "red": {
+          "hex": "#D20F39",
+          "slot": "re"
+        },
+        "orange": {
+          "hex": "#FE640B",
+          "slot": "or"
+        },
+        "yellow": {
+          "hex": "#DF8E1D",
+          "slot": "ye"
+        },
+        "green": {
+          "hex": "#40A02B",
+          "slot": "gr"
+        },
+        "cyan": {
+          "hex": "#179299",
+          "slot": "cy"
+        },
+        "blue": {
+          "hex": "#1E66F5",
+          "slot": "bl"
+        },
+        "purple": {
+          "hex": "#8839EF",
+          "slot": "pu"
+        },
+        "magenta": {
+          "hex": "#EA76CB",
+          "slot": "ma"
+        }
+      },
+      "ramp": {
+        "source": "derived in OKLCH from each official color (the official color is kept at its nearest step); neutral is the palette's own named neutrals",
+        "steps": [
+          50,
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900,
+          950
+        ],
+        "colors": {
+          "red": {
+            "50": "#FFF2F1",
+            "100": "#FFDFDE",
+            "200": "#FFC3C2",
+            "300": "#FF9A9A",
+            "400": "#FE6971",
+            "500": "#ED3D51",
+            "600": "#D20F39",
+            "700": "#AB012B",
+            "800": "#80001E",
+            "900": "#580011",
+            "950": "#3B0007"
+          },
+          "orange": {
+            "50": "#FEF2EE",
+            "100": "#FEE1D5",
+            "200": "#FFC5AF",
+            "300": "#FF9E77",
+            "400": "#FE640B",
+            "500": "#E25600",
+            "600": "#BC4702",
+            "700": "#983700",
+            "800": "#712700",
+            "900": "#4D1700",
+            "950": "#330B00"
+          },
+          "yellow": {
+            "50": "#FEF3E8",
+            "100": "#FEE3C6",
+            "200": "#FFC990",
+            "300": "#F6A749",
+            "400": "#DF8E1D",
+            "500": "#BF7602",
+            "600": "#9F6204",
+            "700": "#804E01",
+            "800": "#5F3800",
+            "900": "#402400",
+            "950": "#291500"
+          },
+          "green": {
+            "50": "#E3FFDD",
+            "100": "#C7F8BD",
+            "200": "#A8E89B",
+            "300": "#82D272",
+            "400": "#60BA4D",
+            "500": "#40A02B",
+            "600": "#268808",
+            "700": "#1A6E00",
+            "800": "#115100",
+            "900": "#073600",
+            "950": "#022200"
+          },
+          "cyan": {
+            "50": "#DCFDFF",
+            "100": "#C2F3F6",
+            "200": "#A0E2E6",
+            "300": "#76CBD0",
+            "400": "#4FB3B9",
+            "500": "#179299",
+            "600": "#008188",
+            "700": "#05686D",
+            "800": "#004C50",
+            "900": "#003235",
+            "950": "#002022"
+          },
+          "blue": {
+            "50": "#F1F5FE",
+            "100": "#DCE9FE",
+            "200": "#BED5FE",
+            "300": "#96BBFE",
+            "400": "#6D9FFF",
+            "500": "#4281FE",
+            "600": "#1E66F5",
+            "700": "#0049D3",
+            "800": "#00359F",
+            "900": "#00216F",
+            "950": "#00124D"
+          },
+          "purple": {
+            "50": "#F6F3FF",
+            "100": "#EAE3FE",
+            "200": "#D9CBFF",
+            "300": "#C3AAFE",
+            "400": "#AE86FF",
+            "500": "#9B5EFE",
+            "600": "#8839EF",
+            "700": "#7011CF",
+            "800": "#53009F",
+            "900": "#38006E",
+            "950": "#23004B"
+          },
+          "magenta": {
+            "50": "#FEF1F9",
+            "100": "#FFDCF3",
+            "200": "#FEBCEA",
+            "300": "#FE8DDF",
+            "400": "#EA76CB",
+            "500": "#C859AC",
+            "600": "#AC4292",
+            "700": "#8F2C78",
+            "800": "#6F155C",
+            "900": "#4F0040",
+            "950": "#34002A"
+          },
+          "neutral": {
+            "base": "#EFF1F5",
+            "mantle": "#E6E9EF",
+            "crust": "#DCE0E8",
+            "surface0": "#CCD0DA",
+            "surface1": "#BCC0CC",
+            "surface2": "#ACB0BE",
+            "overlay0": "#9CA0B0",
+            "overlay1": "#8C8FA1",
+            "overlay2": "#7C7F93",
+            "subtext0": "#6C6F85",
+            "subtext1": "#5C5F77",
+            "text": "#4C4F69"
+          }
+        }
+      },
+      "tints": {
+        "red": [
+          "#D20F39",
+          "#D7274D",
+          "#DB3F61",
+          "#E05774",
+          "#E46F88",
+          "#E9879C",
+          "#ED9FB0",
+          "#F2B7C4",
+          "#F6CFD7"
+        ],
+        "orange": [
+          "#FE640B",
+          "#FE7423",
+          "#FE833C",
+          "#FE9354",
+          "#FEA26D",
+          "#FFB285",
+          "#FFC19D",
+          "#FFD1B6",
+          "#FFE0CE"
+        ],
+        "yellow": [
+          "#DF8E1D",
+          "#E29934",
+          "#E5A54A",
+          "#E9B061",
+          "#ECBB77",
+          "#EFC78E",
+          "#F2D2A5",
+          "#F5DDBB",
+          "#F9E8D2"
+        ],
+        "green": [
+          "#40A02B",
+          "#53AA40",
+          "#66B355",
+          "#79BC6B",
+          "#8CC680",
+          "#A0D095",
+          "#B3D9AA",
+          "#C6E3BF",
+          "#D9ECD5"
+        ],
+        "cyan": [
+          "#179299",
+          "#2E9DA3",
+          "#45A8AD",
+          "#5DB3B8",
+          "#74BEC2",
+          "#8BC9CC",
+          "#A2D3D6",
+          "#B9DEE0",
+          "#D1E9EB"
+        ],
+        "blue": [
+          "#1E66F5",
+          "#3575F6",
+          "#4B85F7",
+          "#6294F8",
+          "#78A3F9",
+          "#8FB3FA",
+          "#A5C2FB",
+          "#BBD1FC",
+          "#D2E0FD"
+        ],
+        "purple": [
+          "#8839EF",
+          "#944DF1",
+          "#A061F2",
+          "#AC74F4",
+          "#B888F5",
+          "#C39CF7",
+          "#CFB0F9",
+          "#DBC4FA",
+          "#E7D7FC"
+        ],
+        "magenta": [
+          "#EA76CB",
+          "#EC84D0",
+          "#EE91D5",
+          "#F09FDB",
+          "#F2ADE0",
+          "#F4BBE5",
+          "#F7C8EA",
+          "#F9D6EF",
+          "#FBE4F5"
+        ],
+        "neutral": [
+          "#6C6F85",
+          "#7B7D91",
+          "#898C9D",
+          "#989AAA",
+          "#A7A9B6",
+          "#B6B7C2",
+          "#C4C5CE",
+          "#D3D4DA",
+          "#E2E2E7"
+        ]
+      },
+      "tones": {
+        "red": [
+          "#D20F39",
+          "#CB1B41",
+          "#C42849",
+          "#BC3451",
+          "#B54059",
+          "#AE4D62",
+          "#A7596A",
+          "#A06572",
+          "#98717A"
+        ],
+        "orange": [
+          "#FE640B",
+          "#F26818",
+          "#E76C24",
+          "#DB6F31",
+          "#D0733E",
+          "#C4774A",
+          "#B87B57",
+          "#AD7F64",
+          "#A18271"
+        ],
+        "yellow": [
+          "#DF8E1D",
+          "#D78E28",
+          "#CE8D33",
+          "#C58D3E",
+          "#BD8C49",
+          "#B48C54",
+          "#AC8C5E",
+          "#A38B69",
+          "#9B8B74"
+        ],
+        "green": [
+          "#40A02B",
+          "#479E35",
+          "#4F9C3E",
+          "#569948",
+          "#5E9751",
+          "#65955A",
+          "#6C9364",
+          "#74916E",
+          "#7B8E77"
+        ],
+        "cyan": [
+          "#179299",
+          "#239198",
+          "#2E9096",
+          "#399094",
+          "#458F93",
+          "#518E92",
+          "#5C8D90",
+          "#678C8F",
+          "#738C8D"
+        ],
+        "blue": [
+          "#1E66F5",
+          "#296AEA",
+          "#346DE0",
+          "#3E71D5",
+          "#4974CA",
+          "#5478C0",
+          "#5F7CB5",
+          "#6A7FAA",
+          "#74839F"
+        ],
+        "purple": [
+          "#8839EF",
+          "#8841E5",
+          "#8849DB",
+          "#8951D1",
+          "#8959C7",
+          "#8962BD",
+          "#896AB2",
+          "#8972A8",
+          "#8A7A9E"
+        ],
+        "magenta": [
+          "#EA76CB",
+          "#E078C4",
+          "#D77ABE",
+          "#CD7CB7",
+          "#C47EB1",
+          "#BA80AB",
+          "#B082A4",
+          "#A7849E",
+          "#9D8697"
+        ],
+        "neutral": [
+          "#6C6F85",
+          "#6F7286",
+          "#727486",
+          "#757787",
+          "#787A87",
+          "#7B7D88",
+          "#7E7F88",
+          "#818289",
+          "#848589"
+        ]
+      },
+      "shades": {
+        "red": [
+          "#D20F39",
+          "#BD0E33",
+          "#A80C2E",
+          "#930B28",
+          "#7E0922",
+          "#69081D",
+          "#540617",
+          "#3F0511",
+          "#2A030B"
+        ],
+        "orange": [
+          "#FE640B",
+          "#E55A0A",
+          "#CB5009",
+          "#B24608",
+          "#983C07",
+          "#7F3206",
+          "#662804",
+          "#4C1E03",
+          "#331402"
+        ],
+        "yellow": [
+          "#DF8E1D",
+          "#C9801A",
+          "#B27217",
+          "#9C6314",
+          "#865511",
+          "#70470F",
+          "#59390C",
+          "#432B09",
+          "#2D1C06"
+        ],
+        "green": [
+          "#40A02B",
+          "#3A9027",
+          "#338022",
+          "#2D701E",
+          "#26601A",
+          "#205016",
+          "#1A4011",
+          "#13300D",
+          "#0D2009"
+        ],
+        "cyan": [
+          "#179299",
+          "#15838A",
+          "#12757A",
+          "#10666B",
+          "#0E585C",
+          "#0C494D",
+          "#093A3D",
+          "#072C2E",
+          "#051D1F"
+        ],
+        "blue": [
+          "#1E66F5",
+          "#1B5CDD",
+          "#1852C4",
+          "#1547AB",
+          "#123D93",
+          "#0F337B",
+          "#0C2962",
+          "#091F4A",
+          "#061431"
+        ],
+        "purple": [
+          "#8839EF",
+          "#7A33D7",
+          "#6D2EBF",
+          "#5F28A7",
+          "#52228F",
+          "#441D78",
+          "#361760",
+          "#291148",
+          "#1B0B30"
+        ],
+        "magenta": [
+          "#EA76CB",
+          "#D36AB7",
+          "#BB5EA2",
+          "#A4538E",
+          "#8C477A",
+          "#753B66",
+          "#5E2F51",
+          "#46233D",
+          "#2F1829"
+        ],
+        "neutral": [
+          "#6C6F85",
+          "#616478",
+          "#56596A",
+          "#4C4E5D",
+          "#414350",
+          "#363843",
+          "#2B2C35",
+          "#202128",
+          "#16161B"
+        ]
+      },
+      "extra": [
+        {
+          "group": "All 14 accents",
+          "note": "The full Latte accent set, in Catppuccin's own order.",
+          "colors": [
+            {
+              "name": "rosewater",
+              "hex": "#DC8A78"
+            },
+            {
+              "name": "flamingo",
+              "hex": "#DD7878"
+            },
+            {
+              "name": "pink",
+              "hex": "#EA76CB"
+            },
+            {
+              "name": "mauve",
+              "hex": "#8839EF"
+            },
+            {
+              "name": "red",
+              "hex": "#D20F39"
+            },
+            {
+              "name": "maroon",
+              "hex": "#E64553"
+            },
+            {
+              "name": "peach",
+              "hex": "#FE640B"
+            },
+            {
+              "name": "yellow",
+              "hex": "#DF8E1D"
+            },
+            {
+              "name": "green",
+              "hex": "#40A02B"
+            },
+            {
+              "name": "teal",
+              "hex": "#179299"
+            },
+            {
+              "name": "sky",
+              "hex": "#04A5E5"
+            },
+            {
+              "name": "sapphire",
+              "hex": "#209FB5"
+            },
+            {
+              "name": "blue",
+              "hex": "#1E66F5"
+            },
+            {
+              "name": "lavender",
+              "hex": "#7287FD"
+            }
+          ]
+        },
+        {
+          "group": "Neutral ramp",
+          "note": "Every named neutral in Latte, crust to text.",
+          "colors": [
+            {
+              "name": "crust",
+              "hex": "#DCE0E8"
+            },
+            {
+              "name": "mantle",
+              "hex": "#E6E9EF"
+            },
+            {
+              "name": "base",
+              "hex": "#EFF1F5"
+            },
+            {
+              "name": "surface0",
+              "hex": "#CCD0DA"
+            },
+            {
+              "name": "surface1",
+              "hex": "#BCC0CC"
+            },
+            {
+              "name": "surface2",
+              "hex": "#ACB0BE"
+            },
+            {
+              "name": "overlay0",
+              "hex": "#9CA0B0"
+            },
+            {
+              "name": "overlay1",
+              "hex": "#8C8FA1"
+            },
+            {
+              "name": "overlay2",
+              "hex": "#7C7F93"
+            },
+            {
+              "name": "subtext0",
+              "hex": "#6C6F85"
+            },
+            {
+              "name": "subtext1",
+              "hex": "#5C5F77"
+            },
+            {
+              "name": "text",
+              "hex": "#4C4F69"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frappe",
+      "name": "Frappé",
+      "kind": "dark",
+      "base": {
+        "bg": {
+          "hex": "#303446",
+          "slot": "bg",
+          "role": "page"
+        },
+        "bg-2": {
+          "hex": "#292C3C",
+          "slot": "bg2",
+          "role": "panels"
+        },
+        "ui": {
+          "hex": "#414559",
+          "slot": "ui",
+          "role": "borders"
+        },
+        "ui-2": {
+          "hex": "#51576D",
+          "slot": "ui2",
+          "role": "hover"
+        },
+        "ui-3": {
+          "hex": "#626880",
+          "slot": "ui3",
+          "role": "active"
+        },
+        "tx-3": {
+          "hex": "#838BA7",
+          "slot": "tx3",
+          "role": "faint"
+        },
+        "tx-2": {
+          "hex": "#A5ADCE",
+          "slot": "tx2",
+          "role": "muted"
+        },
+        "tx": {
+          "hex": "#C6D0F5",
+          "slot": "tx",
+          "role": "text"
+        }
+      },
+      "accents": {
+        "red": {
+          "hex": "#E78284",
+          "slot": "re"
+        },
+        "orange": {
+          "hex": "#EF9F76",
+          "slot": "or"
+        },
+        "yellow": {
+          "hex": "#E5C890",
+          "slot": "ye"
+        },
+        "green": {
+          "hex": "#A6D189",
+          "slot": "gr"
+        },
+        "cyan": {
+          "hex": "#81C8BE",
+          "slot": "cy"
+        },
+        "blue": {
+          "hex": "#8CAAEE",
+          "slot": "bl"
+        },
+        "purple": {
+          "hex": "#CA9EE6",
+          "slot": "pu"
+        },
+        "magenta": {
+          "hex": "#F4B8E4",
+          "slot": "ma"
+        }
+      },
+      "ramp": {
+        "source": "derived in OKLCH from each official color (the official color is kept at its nearest step); neutral is the palette's own named neutrals",
+        "steps": [
+          50,
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900,
+          950
+        ],
+        "colors": {
+          "red": {
+            "50": "#FEF2F2",
+            "100": "#FEE0DF",
+            "200": "#FEC3C2",
+            "300": "#FD9B9C",
+            "400": "#E78284",
+            "500": "#C9686B",
+            "600": "#AC5155",
+            "700": "#903C40",
+            "800": "#70262B",
+            "900": "#501118",
+            "950": "#38030A"
+          },
+          "orange": {
+            "50": "#FEF2ED",
+            "100": "#FFE1D2",
+            "200": "#FFC6A9",
+            "300": "#EF9F76",
+            "400": "#D98C63",
+            "500": "#BE744D",
+            "600": "#A25D38",
+            "700": "#864725",
+            "800": "#683110",
+            "900": "#4A1C00",
+            "950": "#310F00"
+          },
+          "yellow": {
+            "50": "#FFF4DF",
+            "100": "#FCE5B9",
+            "200": "#E5C890",
+            "300": "#D3B77F",
+            "400": "#B99E68",
+            "500": "#9F8552",
+            "600": "#866E3E",
+            "700": "#6D572B",
+            "800": "#523F17",
+            "900": "#382805",
+            "950": "#251800"
+          },
+          "green": {
+            "50": "#E7FEDA",
+            "100": "#D4F4BF",
+            "200": "#BAE39F",
+            "300": "#A6D189",
+            "400": "#87B06A",
+            "500": "#709754",
+            "600": "#5A7E3F",
+            "700": "#45662C",
+            "800": "#2F4C18",
+            "900": "#1B3305",
+            "950": "#0D2100"
+          },
+          "cyan": {
+            "50": "#DDFDF8",
+            "100": "#C4F3EC",
+            "200": "#A4E3D9",
+            "300": "#81C8BE",
+            "400": "#6BB1A7",
+            "500": "#53978E",
+            "600": "#3D7F76",
+            "700": "#29675F",
+            "800": "#124C46",
+            "900": "#00342F",
+            "950": "#00201D"
+          },
+          "blue": {
+            "50": "#F1F5FF",
+            "100": "#DEE8FE",
+            "200": "#C1D4FE",
+            "300": "#9BB9FD",
+            "400": "#8CAAEE",
+            "500": "#6B87C8",
+            "600": "#566FAC",
+            "700": "#415990",
+            "800": "#2C4070",
+            "900": "#192951",
+            "950": "#0B1839"
+          },
+          "purple": {
+            "50": "#F9F2FE",
+            "100": "#F2E0FF",
+            "200": "#E7C4FE",
+            "300": "#CA9EE6",
+            "400": "#B88DD4",
+            "500": "#9F75B9",
+            "600": "#865F9E",
+            "700": "#6D4983",
+            "800": "#523265",
+            "900": "#381D48",
+            "950": "#250E32"
+          },
+          "magenta": {
+            "50": "#FFF0FA",
+            "100": "#FFDCF5",
+            "200": "#F4B8E4",
+            "300": "#E0A5D0",
+            "400": "#C58DB6",
+            "500": "#AA759D",
+            "600": "#905F83",
+            "700": "#764A6B",
+            "800": "#593350",
+            "900": "#3E1E37",
+            "950": "#2A1024"
+          },
+          "neutral": {
+            "text": "#C6D0F5",
+            "subtext1": "#B5BFE2",
+            "subtext0": "#A5ADCE",
+            "overlay2": "#949CBB",
+            "overlay1": "#838BA7",
+            "overlay0": "#737994",
+            "surface2": "#626880",
+            "surface1": "#51576D",
+            "surface0": "#414559",
+            "base": "#303446",
+            "mantle": "#292C3C",
+            "crust": "#232634"
+          }
+        }
+      },
+      "tints": {
+        "red": [
+          "#E78284",
+          "#E98F90",
+          "#EC9B9D",
+          "#EEA7A9",
+          "#F1B4B5",
+          "#F3C1C2",
+          "#F5CDCE",
+          "#F8DADA",
+          "#FAE6E6"
+        ],
+        "orange": [
+          "#EF9F76",
+          "#F1A984",
+          "#F2B291",
+          "#F4BC9F",
+          "#F5C5AD",
+          "#F7CFBB",
+          "#F9D9C8",
+          "#FAE2D6",
+          "#FCECE4"
+        ],
+        "yellow": [
+          "#E5C890",
+          "#E8CE9B",
+          "#EAD3A6",
+          "#EDD8B1",
+          "#EFDEBC",
+          "#F2E3C8",
+          "#F5E9D3",
+          "#F7EFDE",
+          "#FAF4E9"
+        ],
+        "green": [
+          "#A6D189",
+          "#AFD695",
+          "#B8DAA1",
+          "#C1DFAC",
+          "#CAE3B8",
+          "#D3E8C4",
+          "#DBEDD0",
+          "#E4F1DC",
+          "#EDF6E7"
+        ],
+        "cyan": [
+          "#81C8BE",
+          "#8ECEC5",
+          "#9AD3CB",
+          "#A7D8D2",
+          "#B3DED8",
+          "#C0E3DF",
+          "#CDE9E5",
+          "#D9EFEC",
+          "#E6F4F2"
+        ],
+        "blue": [
+          "#8CAAEE",
+          "#98B3F0",
+          "#A3BBF1",
+          "#AFC3F3",
+          "#BACCF5",
+          "#C6D4F7",
+          "#D1DDF8",
+          "#DDE5FA",
+          "#E8EEFC"
+        ],
+        "purple": [
+          "#CA9EE6",
+          "#CFA8E9",
+          "#D5B1EB",
+          "#DABBEE",
+          "#DFC5F0",
+          "#E4CFF3",
+          "#EAD8F5",
+          "#EFE2F8",
+          "#F4ECFA"
+        ],
+        "magenta": [
+          "#F4B8E4",
+          "#F5BFE7",
+          "#F6C6E9",
+          "#F7CDEC",
+          "#F8D4EF",
+          "#FADCF2",
+          "#FBE3F4",
+          "#FCEAF7",
+          "#FDF1FA"
+        ],
+        "neutral": [
+          "#A5ADCE",
+          "#AEB5D3",
+          "#B7BDD8",
+          "#C0C6DD",
+          "#C9CEE2",
+          "#D2D6E7",
+          "#DBDEEB",
+          "#E4E6F0",
+          "#EDEFF5"
+        ]
+      },
+      "tones": {
+        "red": [
+          "#E78284",
+          "#DE8385",
+          "#D48485",
+          "#CB8486",
+          "#C28586",
+          "#B98687",
+          "#AF8788",
+          "#A68888",
+          "#9D8889"
+        ],
+        "orange": [
+          "#EF9F76",
+          "#E59D78",
+          "#DB9B7A",
+          "#D1997C",
+          "#C7977E",
+          "#BD9480",
+          "#B29282",
+          "#A89084",
+          "#9E8E86"
+        ],
+        "yellow": [
+          "#E5C890",
+          "#DCC28F",
+          "#D3BC8F",
+          "#CAB58E",
+          "#C1AF8E",
+          "#B8A98D",
+          "#AEA38C",
+          "#A59D8C",
+          "#9C968B"
+        ],
+        "green": [
+          "#A6D189",
+          "#A3CA89",
+          "#A0C389",
+          "#9EBC89",
+          "#9BB589",
+          "#98AE8A",
+          "#95A68A",
+          "#929F8A",
+          "#90988A"
+        ],
+        "cyan": [
+          "#81C8BE",
+          "#82C2B9",
+          "#83BCB4",
+          "#84B5AE",
+          "#85AFA9",
+          "#85A9A4",
+          "#86A39F",
+          "#879D9A",
+          "#889694"
+        ],
+        "blue": [
+          "#8CAAEE",
+          "#8CA7E4",
+          "#8CA4DA",
+          "#8BA0D0",
+          "#8B9DC6",
+          "#8B9ABC",
+          "#8B97B2",
+          "#8B94A8",
+          "#8A909E"
+        ],
+        "purple": [
+          "#CA9EE6",
+          "#C49CDD",
+          "#BD9AD4",
+          "#B798CA",
+          "#B096C1",
+          "#AA94B8",
+          "#A492AF",
+          "#9D90A6",
+          "#978E9C"
+        ],
+        "magenta": [
+          "#F4B8E4",
+          "#E9B3DB",
+          "#DFAFD2",
+          "#D4AAC9",
+          "#CAA6C0",
+          "#BFA1B7",
+          "#B49CAE",
+          "#AA98A5",
+          "#9F939C"
+        ],
+        "neutral": [
+          "#A5ADCE",
+          "#A2AAC7",
+          "#A0A6C0",
+          "#9DA3BA",
+          "#9A9FB3",
+          "#989CAC",
+          "#9598A5",
+          "#92959E",
+          "#8F9198"
+        ]
+      },
+      "shades": {
+        "red": [
+          "#E78284",
+          "#D07577",
+          "#B9686A",
+          "#A25B5C",
+          "#8B4E4F",
+          "#744142",
+          "#5C3435",
+          "#452728",
+          "#2E1A1A"
+        ],
+        "orange": [
+          "#EF9F76",
+          "#D78F6A",
+          "#BF7F5E",
+          "#A76F53",
+          "#8F5F47",
+          "#78503B",
+          "#60402F",
+          "#483023",
+          "#302018"
+        ],
+        "yellow": [
+          "#E5C890",
+          "#CEB482",
+          "#B7A073",
+          "#A08C65",
+          "#897856",
+          "#736448",
+          "#5C503A",
+          "#453C2B",
+          "#2E281D"
+        ],
+        "green": [
+          "#A6D189",
+          "#95BC7B",
+          "#85A76E",
+          "#749260",
+          "#647D52",
+          "#536945",
+          "#425437",
+          "#323F29",
+          "#212A1B"
+        ],
+        "cyan": [
+          "#81C8BE",
+          "#74B4AB",
+          "#67A098",
+          "#5A8C85",
+          "#4D7872",
+          "#41645F",
+          "#34504C",
+          "#273C39",
+          "#1A2826"
+        ],
+        "blue": [
+          "#8CAAEE",
+          "#7E99D6",
+          "#7088BE",
+          "#6277A7",
+          "#54668F",
+          "#465577",
+          "#38445F",
+          "#2A3347",
+          "#1C2230"
+        ],
+        "purple": [
+          "#CA9EE6",
+          "#B68ECF",
+          "#A27EB8",
+          "#8D6FA1",
+          "#795F8A",
+          "#654F73",
+          "#513F5C",
+          "#3D2F45",
+          "#28202E"
+        ],
+        "magenta": [
+          "#F4B8E4",
+          "#DCA6CD",
+          "#C393B6",
+          "#AB81A0",
+          "#926E89",
+          "#7A5C72",
+          "#624A5B",
+          "#493744",
+          "#31252E"
+        ],
+        "neutral": [
+          "#A5ADCE",
+          "#959CB9",
+          "#848AA5",
+          "#747990",
+          "#63687C",
+          "#535767",
+          "#424552",
+          "#32343E",
+          "#212329"
+        ]
+      },
+      "extra": [
+        {
+          "group": "All 14 accents",
+          "note": "The full Frappé accent set, in Catppuccin's own order.",
+          "colors": [
+            {
+              "name": "rosewater",
+              "hex": "#F2D5CF"
+            },
+            {
+              "name": "flamingo",
+              "hex": "#EEBEBE"
+            },
+            {
+              "name": "pink",
+              "hex": "#F4B8E4"
+            },
+            {
+              "name": "mauve",
+              "hex": "#CA9EE6"
+            },
+            {
+              "name": "red",
+              "hex": "#E78284"
+            },
+            {
+              "name": "maroon",
+              "hex": "#EA999C"
+            },
+            {
+              "name": "peach",
+              "hex": "#EF9F76"
+            },
+            {
+              "name": "yellow",
+              "hex": "#E5C890"
+            },
+            {
+              "name": "green",
+              "hex": "#A6D189"
+            },
+            {
+              "name": "teal",
+              "hex": "#81C8BE"
+            },
+            {
+              "name": "sky",
+              "hex": "#99D1DB"
+            },
+            {
+              "name": "sapphire",
+              "hex": "#85C1DC"
+            },
+            {
+              "name": "blue",
+              "hex": "#8CAAEE"
+            },
+            {
+              "name": "lavender",
+              "hex": "#BABBF1"
+            }
+          ]
+        },
+        {
+          "group": "Neutral ramp",
+          "note": "Every named neutral in Frappé, crust to text.",
+          "colors": [
+            {
+              "name": "crust",
+              "hex": "#232634"
+            },
+            {
+              "name": "mantle",
+              "hex": "#292C3C"
+            },
+            {
+              "name": "base",
+              "hex": "#303446"
+            },
+            {
+              "name": "surface0",
+              "hex": "#414559"
+            },
+            {
+              "name": "surface1",
+              "hex": "#51576D"
+            },
+            {
+              "name": "surface2",
+              "hex": "#626880"
+            },
+            {
+              "name": "overlay0",
+              "hex": "#737994"
+            },
+            {
+              "name": "overlay1",
+              "hex": "#838BA7"
+            },
+            {
+              "name": "overlay2",
+              "hex": "#949CBB"
+            },
+            {
+              "name": "subtext0",
+              "hex": "#A5ADCE"
+            },
+            {
+              "name": "subtext1",
+              "hex": "#B5BFE2"
+            },
+            {
+              "name": "text",
+              "hex": "#C6D0F5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "macchiato",
+      "name": "Macchiato",
+      "kind": "dark",
+      "base": {
+        "bg": {
+          "hex": "#24273A",
+          "slot": "bg",
+          "role": "page"
+        },
+        "bg-2": {
+          "hex": "#1E2030",
+          "slot": "bg2",
+          "role": "panels"
+        },
+        "ui": {
+          "hex": "#363A4F",
+          "slot": "ui",
+          "role": "borders"
+        },
+        "ui-2": {
+          "hex": "#494D64",
+          "slot": "ui2",
+          "role": "hover"
+        },
+        "ui-3": {
+          "hex": "#5B6078",
+          "slot": "ui3",
+          "role": "active"
+        },
+        "tx-3": {
+          "hex": "#8087A2",
+          "slot": "tx3",
+          "role": "faint"
+        },
+        "tx-2": {
+          "hex": "#A5ADCB",
+          "slot": "tx2",
+          "role": "muted"
+        },
+        "tx": {
+          "hex": "#CAD3F5",
+          "slot": "tx",
+          "role": "text"
+        }
+      },
+      "accents": {
+        "red": {
+          "hex": "#ED8796",
+          "slot": "re"
+        },
+        "orange": {
+          "hex": "#F5A97F",
+          "slot": "or"
+        },
+        "yellow": {
+          "hex": "#EED49F",
+          "slot": "ye"
+        },
+        "green": {
+          "hex": "#A6DA95",
+          "slot": "gr"
+        },
+        "cyan": {
+          "hex": "#8BD5CA",
+          "slot": "cy"
+        },
+        "blue": {
+          "hex": "#8AADF4",
+          "slot": "bl"
+        },
+        "purple": {
+          "hex": "#C6A0F6",
+          "slot": "pu"
+        },
+        "magenta": {
+          "hex": "#F5BDE6",
+          "slot": "ma"
+        }
+      },
+      "ramp": {
+        "source": "derived in OKLCH from each official color (the official color is kept at its nearest step); neutral is the palette's own named neutrals",
+        "steps": [
+          50,
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900,
+          950
+        ],
+        "colors": {
+          "red": {
+            "50": "#FFF1F3",
+            "100": "#FEDFE2",
+            "200": "#FFC2C9",
+            "300": "#FE99A7",
+            "400": "#ED8796",
+            "500": "#C76776",
+            "600": "#AB5060",
+            "700": "#8E3B4B",
+            "800": "#6E2534",
+            "900": "#4F1120",
+            "950": "#370311"
+          },
+          "orange": {
+            "50": "#FEF3ED",
+            "100": "#FFE1D1",
+            "200": "#FFC6A8",
+            "300": "#F5A97F",
+            "400": "#D68D65",
+            "500": "#BB764E",
+            "600": "#9F5F3A",
+            "700": "#844927",
+            "800": "#653313",
+            "900": "#481D01",
+            "950": "#300F00"
+          },
+          "yellow": {
+            "50": "#FFF4DF",
+            "100": "#FCE5B7",
+            "200": "#EED49F",
+            "300": "#D1B784",
+            "400": "#B79E6D",
+            "500": "#9D8657",
+            "600": "#846F42",
+            "700": "#6B582F",
+            "800": "#50401C",
+            "900": "#372909",
+            "950": "#241900"
+          },
+          "green": {
+            "50": "#E3FFDA",
+            "100": "#CDF6C0",
+            "200": "#A6DA95",
+            "300": "#98CB87",
+            "400": "#80B170",
+            "500": "#699859",
+            "600": "#537F45",
+            "700": "#3F6731",
+            "800": "#2A4D1D",
+            "900": "#16340B",
+            "950": "#082101"
+          },
+          "cyan": {
+            "50": "#DAFEF8",
+            "100": "#BFF5EC",
+            "200": "#9EE4D9",
+            "300": "#8BD5CA",
+            "400": "#69B1A7",
+            "500": "#52988E",
+            "600": "#3C7F76",
+            "700": "#28675F",
+            "800": "#114D46",
+            "900": "#01332E",
+            "950": "#00201D"
+          },
+          "blue": {
+            "50": "#F1F5FE",
+            "100": "#DDE8FF",
+            "200": "#C0D5FE",
+            "300": "#98BAFE",
+            "400": "#8AADF4",
+            "500": "#6788CB",
+            "600": "#5270AF",
+            "700": "#3E5992",
+            "800": "#294072",
+            "900": "#162953",
+            "950": "#09183B"
+          },
+          "purple": {
+            "50": "#F7F3FE",
+            "100": "#EDE2FE",
+            "200": "#DFC8FE",
+            "300": "#C6A0F6",
+            "400": "#B28DE1",
+            "500": "#9975C5",
+            "600": "#815EA9",
+            "700": "#69498D",
+            "800": "#4E326E",
+            "900": "#351D4F",
+            "950": "#230D38"
+          },
+          "magenta": {
+            "50": "#FFF0FA",
+            "100": "#FFDCF5",
+            "200": "#F5BDE6",
+            "300": "#DDA7CF",
+            "400": "#C28EB5",
+            "500": "#A8779B",
+            "600": "#8E6082",
+            "700": "#744B6A",
+            "800": "#58354F",
+            "900": "#3D2036",
+            "950": "#291123"
+          },
+          "neutral": {
+            "text": "#CAD3F5",
+            "subtext1": "#B8C0E0",
+            "subtext0": "#A5ADCB",
+            "overlay2": "#939AB7",
+            "overlay1": "#8087A2",
+            "overlay0": "#6E738D",
+            "surface2": "#5B6078",
+            "surface1": "#494D64",
+            "surface0": "#363A4F",
+            "base": "#24273A",
+            "mantle": "#1E2030",
+            "crust": "#181926"
+          }
+        }
+      },
+      "tints": {
+        "red": [
+          "#ED8796",
+          "#EF93A1",
+          "#F19FAB",
+          "#F2ABB5",
+          "#F4B7C0",
+          "#F6C3CB",
+          "#F8CFD5",
+          "#FADBE0",
+          "#FBE7EA"
+        ],
+        "orange": [
+          "#F5A97F",
+          "#F6B28C",
+          "#F7BA99",
+          "#F8C3A5",
+          "#F9CBB2",
+          "#FAD4BF",
+          "#FBDDCC",
+          "#FCE5D9",
+          "#FDEEE5"
+        ],
+        "yellow": [
+          "#EED49F",
+          "#F0D8A9",
+          "#F1DDB2",
+          "#F3E1BC",
+          "#F5E5C5",
+          "#F7EACF",
+          "#F8EED9",
+          "#FAF2E2",
+          "#FCF6EC"
+        ],
+        "green": [
+          "#A6DA95",
+          "#AFDEA0",
+          "#B8E1AA",
+          "#C1E5B5",
+          "#CAE9BF",
+          "#D3EDCA",
+          "#DBF0D5",
+          "#E4F4DF",
+          "#EDF8EA"
+        ],
+        "cyan": [
+          "#8BD5CA",
+          "#97D9CF",
+          "#A2DDD5",
+          "#AEE2DA",
+          "#B9E6DF",
+          "#C5EAE4",
+          "#D1EEEA",
+          "#DCF2EF",
+          "#E8F7F4"
+        ],
+        "blue": [
+          "#8AADF4",
+          "#96B5F5",
+          "#A1BDF6",
+          "#ADC6F7",
+          "#B9CEF8",
+          "#C4D6FA",
+          "#D0DEFB",
+          "#DCE6FC",
+          "#E8EFFD"
+        ],
+        "purple": [
+          "#C6A0F6",
+          "#CCAAF7",
+          "#D1B3F8",
+          "#D7BCF9",
+          "#DDC6FA",
+          "#E3D0FB",
+          "#E8D9FB",
+          "#EEE3FC",
+          "#F4ECFD"
+        ],
+        "magenta": [
+          "#F5BDE6",
+          "#F6C4E9",
+          "#F7CAEB",
+          "#F8D1EE",
+          "#F9D7F0",
+          "#FADEF3",
+          "#FBE5F5",
+          "#FCEBF8",
+          "#FDF2FA"
+        ],
+        "neutral": [
+          "#A5ADCB",
+          "#AEB5D0",
+          "#B7BDD5",
+          "#C0C6DB",
+          "#C9CEE0",
+          "#D2D6E5",
+          "#DBDEEA",
+          "#E4E6EF",
+          "#EDEFF5"
+        ]
+      },
+      "tones": {
+        "red": [
+          "#ED8796",
+          "#E38795",
+          "#D98894",
+          "#CF8892",
+          "#C58891",
+          "#BC8990",
+          "#B2898F",
+          "#A8898E",
+          "#9E898C"
+        ],
+        "orange": [
+          "#F5A97F",
+          "#EAA680",
+          "#E0A381",
+          "#D5A082",
+          "#CA9D83",
+          "#C09A84",
+          "#B59686",
+          "#AA9387",
+          "#9F9088"
+        ],
+        "yellow": [
+          "#EED49F",
+          "#E4CD9D",
+          "#DAC59B",
+          "#D0BE99",
+          "#C6B697",
+          "#BCAF94",
+          "#B2A892",
+          "#A8A090",
+          "#9E998E"
+        ],
+        "green": [
+          "#A6DA95",
+          "#A3D294",
+          "#A0CA93",
+          "#9EC292",
+          "#9BBA91",
+          "#98B290",
+          "#95AA8E",
+          "#92A28D",
+          "#909A8C"
+        ],
+        "cyan": [
+          "#8BD5CA",
+          "#8BCEC4",
+          "#8BC6BD",
+          "#8BBFB7",
+          "#8BB7B0",
+          "#8BB0AA",
+          "#8AA8A4",
+          "#8AA19D",
+          "#8A9997"
+        ],
+        "blue": [
+          "#8AADF4",
+          "#8AAAE9",
+          "#8AA6DF",
+          "#8AA3D4",
+          "#8A9FCA",
+          "#8A9CBF",
+          "#8A98B4",
+          "#8A95AA",
+          "#8A919F"
+        ],
+        "purple": [
+          "#C6A0F6",
+          "#C09EEB",
+          "#BA9CE0",
+          "#B499D6",
+          "#AE97CB",
+          "#A895C0",
+          "#A293B5",
+          "#9C91AA",
+          "#968EA0"
+        ],
+        "magenta": [
+          "#F5BDE6",
+          "#EAB8DD",
+          "#E0B3D4",
+          "#D5AECA",
+          "#CAA9C1",
+          "#C0A3B8",
+          "#B59EAF",
+          "#AA99A6",
+          "#9F949C"
+        ],
+        "neutral": [
+          "#A5ADCB",
+          "#A2AAC4",
+          "#A0A6BE",
+          "#9DA3B7",
+          "#9A9FB1",
+          "#989CAB",
+          "#9598A4",
+          "#92959E",
+          "#8F9197"
+        ]
+      },
+      "shades": {
+        "red": [
+          "#ED8796",
+          "#D57A87",
+          "#BE6C78",
+          "#A65E69",
+          "#8E515A",
+          "#77444B",
+          "#5F363C",
+          "#47292D",
+          "#2F1B1E"
+        ],
+        "orange": [
+          "#F5A97F",
+          "#DD9872",
+          "#C48766",
+          "#AB7659",
+          "#93654C",
+          "#7B5540",
+          "#624433",
+          "#4A3326",
+          "#312219"
+        ],
+        "yellow": [
+          "#EED49F",
+          "#D6BF8F",
+          "#BEAA7F",
+          "#A7946F",
+          "#8F7F5F",
+          "#776A50",
+          "#5F5540",
+          "#474030",
+          "#302A20"
+        ],
+        "green": [
+          "#A6DA95",
+          "#95C486",
+          "#85AE77",
+          "#749968",
+          "#648359",
+          "#536D4B",
+          "#42573C",
+          "#32412D",
+          "#212C1E"
+        ],
+        "cyan": [
+          "#8BD5CA",
+          "#7DC0B6",
+          "#6FAAA2",
+          "#61958D",
+          "#538079",
+          "#466B65",
+          "#385551",
+          "#2A403D",
+          "#1C2B28"
+        ],
+        "blue": [
+          "#8AADF4",
+          "#7C9CDC",
+          "#6E8AC3",
+          "#6179AB",
+          "#536892",
+          "#45577A",
+          "#374562",
+          "#293449",
+          "#1C2331"
+        ],
+        "purple": [
+          "#C6A0F6",
+          "#B290DD",
+          "#9E80C5",
+          "#8B70AC",
+          "#776094",
+          "#63507B",
+          "#4F4062",
+          "#3B304A",
+          "#282031"
+        ],
+        "magenta": [
+          "#F5BDE6",
+          "#DDAACF",
+          "#C497B8",
+          "#AB84A1",
+          "#93718A",
+          "#7B5F73",
+          "#624C5C",
+          "#4A3945",
+          "#31262E"
+        ],
+        "neutral": [
+          "#A5ADCB",
+          "#959CB7",
+          "#848AA2",
+          "#74798E",
+          "#63687A",
+          "#535766",
+          "#424551",
+          "#32343D",
+          "#212329"
+        ]
+      },
+      "extra": [
+        {
+          "group": "All 14 accents",
+          "note": "The full Macchiato accent set, in Catppuccin's own order.",
+          "colors": [
+            {
+              "name": "rosewater",
+              "hex": "#F4DBD6"
+            },
+            {
+              "name": "flamingo",
+              "hex": "#F0C6C6"
+            },
+            {
+              "name": "pink",
+              "hex": "#F5BDE6"
+            },
+            {
+              "name": "mauve",
+              "hex": "#C6A0F6"
+            },
+            {
+              "name": "red",
+              "hex": "#ED8796"
+            },
+            {
+              "name": "maroon",
+              "hex": "#EE99A0"
+            },
+            {
+              "name": "peach",
+              "hex": "#F5A97F"
+            },
+            {
+              "name": "yellow",
+              "hex": "#EED49F"
+            },
+            {
+              "name": "green",
+              "hex": "#A6DA95"
+            },
+            {
+              "name": "teal",
+              "hex": "#8BD5CA"
+            },
+            {
+              "name": "sky",
+              "hex": "#91D7E3"
+            },
+            {
+              "name": "sapphire",
+              "hex": "#7DC4E4"
+            },
+            {
+              "name": "blue",
+              "hex": "#8AADF4"
+            },
+            {
+              "name": "lavender",
+              "hex": "#B7BDF8"
+            }
+          ]
+        },
+        {
+          "group": "Neutral ramp",
+          "note": "Every named neutral in Macchiato, crust to text.",
+          "colors": [
+            {
+              "name": "crust",
+              "hex": "#181926"
+            },
+            {
+              "name": "mantle",
+              "hex": "#1E2030"
+            },
+            {
+              "name": "base",
+              "hex": "#24273A"
+            },
+            {
+              "name": "surface0",
+              "hex": "#363A4F"
+            },
+            {
+              "name": "surface1",
+              "hex": "#494D64"
+            },
+            {
+              "name": "surface2",
+              "hex": "#5B6078"
+            },
+            {
+              "name": "overlay0",
+              "hex": "#6E738D"
+            },
+            {
+              "name": "overlay1",
+              "hex": "#8087A2"
+            },
+            {
+              "name": "overlay2",
+              "hex": "#939AB7"
+            },
+            {
+              "name": "subtext0",
+              "hex": "#A5ADCB"
+            },
+            {
+              "name": "subtext1",
+              "hex": "#B8C0E0"
+            },
+            {
+              "name": "text",
+              "hex": "#CAD3F5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dark",
+      "name": "Mocha",
+      "kind": "dark",
+      "base": {
+        "bg": {
+          "hex": "#1E1E2E",
+          "slot": "bg",
+          "role": "page"
+        },
+        "bg-2": {
+          "hex": "#181825",
+          "slot": "bg2",
+          "role": "panels"
+        },
+        "ui": {
+          "hex": "#313244",
+          "slot": "ui",
+          "role": "borders"
+        },
+        "ui-2": {
+          "hex": "#45475A",
+          "slot": "ui2",
+          "role": "hover"
+        },
+        "ui-3": {
+          "hex": "#585B70",
+          "slot": "ui3",
+          "role": "active"
+        },
+        "tx-3": {
+          "hex": "#7F849C",
+          "slot": "tx3",
+          "role": "faint"
+        },
+        "tx-2": {
+          "hex": "#A6ADC8",
+          "slot": "tx2",
+          "role": "muted"
+        },
+        "tx": {
+          "hex": "#CDD6F4",
+          "slot": "tx",
+          "role": "text"
+        }
+      },
+      "accents": {
+        "red": {
+          "hex": "#F38BA8",
+          "slot": "re"
+        },
+        "orange": {
+          "hex": "#FAB387",
+          "slot": "or"
+        },
+        "yellow": {
+          "hex": "#F9E2AF",
+          "slot": "ye"
+        },
+        "green": {
+          "hex": "#A6E3A1",
+          "slot": "gr"
+        },
+        "cyan": {
+          "hex": "#94E2D5",
+          "slot": "cy"
+        },
+        "blue": {
+          "hex": "#89B4FA",
+          "slot": "bl"
+        },
+        "purple": {
+          "hex": "#CBA6F7",
+          "slot": "pu"
+        },
+        "magenta": {
+          "hex": "#F5C2E7",
+          "slot": "ma"
+        }
+      },
+      "ramp": {
+        "source": "derived in OKLCH from each official color (the official color is kept at its nearest step); neutral is the palette's own named neutrals",
+        "steps": [
+          50,
+          100,
+          200,
+          300,
+          400,
+          500,
+          600,
+          700,
+          800,
+          900,
+          950
+        ],
+        "colors": {
+          "red": {
+            "50": "#FEF1F4",
+            "100": "#FEDEE5",
+            "200": "#FFC1D0",
+            "300": "#F38BA8",
+            "400": "#E37D9A",
+            "500": "#C76582",
+            "600": "#AA4F6B",
+            "700": "#8E3A55",
+            "800": "#6E243D",
+            "900": "#4E1027",
+            "950": "#360317"
+          },
+          "orange": {
+            "50": "#FEF3EC",
+            "100": "#FEE1D1",
+            "200": "#FFC7A5",
+            "300": "#FAB387",
+            "400": "#D39065",
+            "500": "#B8784F",
+            "600": "#9C613B",
+            "700": "#814B28",
+            "800": "#633514",
+            "900": "#461F02",
+            "950": "#2F1100"
+          },
+          "yellow": {
+            "50": "#FFF4DD",
+            "100": "#F9E2AF",
+            "200": "#E9D29F",
+            "300": "#CEB887",
+            "400": "#B49F70",
+            "500": "#9B875B",
+            "600": "#826F46",
+            "700": "#695933",
+            "800": "#4F401F",
+            "900": "#352A0D",
+            "950": "#231902"
+          },
+          "green": {
+            "50": "#E2FFDF",
+            "100": "#C6F8C1",
+            "200": "#A6E3A1",
+            "300": "#91CD8C",
+            "400": "#79B375",
+            "500": "#62995E",
+            "600": "#4D804A",
+            "700": "#396836",
+            "800": "#244D22",
+            "900": "#11340F",
+            "950": "#042203"
+          },
+          "cyan": {
+            "50": "#D7FFF8",
+            "100": "#B8F7EC",
+            "200": "#94E2D5",
+            "300": "#7ECCBF",
+            "400": "#66B2A6",
+            "500": "#50988D",
+            "600": "#3A7F75",
+            "700": "#26675E",
+            "800": "#0F4D45",
+            "900": "#00342E",
+            "950": "#00201C"
+          },
+          "blue": {
+            "50": "#F0F5FE",
+            "100": "#DCE9FE",
+            "200": "#BCD6FF",
+            "300": "#89B4FA",
+            "400": "#78A2E7",
+            "500": "#6189CB",
+            "600": "#4C71AE",
+            "700": "#385A92",
+            "800": "#244172",
+            "900": "#112A53",
+            "950": "#05193B"
+          },
+          "purple": {
+            "50": "#F8F2FF",
+            "100": "#EEE2FE",
+            "200": "#E0C8FE",
+            "300": "#CBA6F7",
+            "400": "#B28EDD",
+            "500": "#9976C1",
+            "600": "#8160A5",
+            "700": "#684A8A",
+            "800": "#4E336B",
+            "900": "#351E4C",
+            "950": "#230F36"
+          },
+          "magenta": {
+            "50": "#FFF0FB",
+            "100": "#FEDCF5",
+            "200": "#F5C2E7",
+            "300": "#DAA9CD",
+            "400": "#BF90B3",
+            "500": "#A57999",
+            "600": "#8B6281",
+            "700": "#724D68",
+            "800": "#56364E",
+            "900": "#3B2135",
+            "950": "#271222"
+          },
+          "neutral": {
+            "text": "#CDD6F4",
+            "subtext1": "#BAC2DE",
+            "subtext0": "#A6ADC8",
+            "overlay2": "#9399B2",
+            "overlay1": "#7F849C",
+            "overlay0": "#6C7086",
+            "surface2": "#585B70",
+            "surface1": "#45475A",
+            "surface0": "#313244",
+            "base": "#1E1E2E",
+            "mantle": "#181825",
+            "crust": "#11111B"
+          }
+        }
+      },
+      "tints": {
+        "red": [
+          "#F38BA8",
+          "#F497B1",
+          "#F5A2B9",
+          "#F7AEC2",
+          "#F8B9CB",
+          "#F9C5D3",
+          "#FAD1DC",
+          "#FBDCE5",
+          "#FDE8EE"
+        ],
+        "orange": [
+          "#FAB387",
+          "#FBBB93",
+          "#FBC29F",
+          "#FBCAAB",
+          "#FCD1B7",
+          "#FDD9C3",
+          "#FDE1CF",
+          "#FEE8DB",
+          "#FEF0E7"
+        ],
+        "yellow": [
+          "#F9E2AF",
+          "#FAE5B7",
+          "#FAE8BF",
+          "#FBEBC7",
+          "#FBEECF",
+          "#FCF1D7",
+          "#FDF3DF",
+          "#FDF6E7",
+          "#FEF9EF"
+        ],
+        "green": [
+          "#A6E3A1",
+          "#AFE6AA",
+          "#B8E9B4",
+          "#C1EBBD",
+          "#CAEEC7",
+          "#D3F1D0",
+          "#DBF4D9",
+          "#E4F7E3",
+          "#EDF9EC"
+        ],
+        "cyan": [
+          "#94E2D5",
+          "#9FE5D9",
+          "#A9E8DD",
+          "#B4EBE2",
+          "#BFEEE6",
+          "#CAF1EA",
+          "#D4F3EE",
+          "#DFF6F2",
+          "#EAF9F7"
+        ],
+        "blue": [
+          "#89B4FA",
+          "#95BCFB",
+          "#A1C3FB",
+          "#ACCBFB",
+          "#B8D2FC",
+          "#C4DAFD",
+          "#D0E1FD",
+          "#DCE9FE",
+          "#E7F0FE"
+        ],
+        "purple": [
+          "#CBA6F7",
+          "#D0AFF8",
+          "#D5B8F9",
+          "#DBC1F9",
+          "#E0CAFA",
+          "#E5D3FB",
+          "#EADBFC",
+          "#EFE4FD",
+          "#F5EDFD"
+        ],
+        "magenta": [
+          "#F5C2E7",
+          "#F6C8E9",
+          "#F7CEEC",
+          "#F8D4EE",
+          "#F9DAF1",
+          "#FAE1F3",
+          "#FBE7F5",
+          "#FCEDF8",
+          "#FDF3FA"
+        ],
+        "neutral": [
+          "#A6ADC8",
+          "#AFB5CE",
+          "#B8BDD3",
+          "#C1C6D8",
+          "#CACEDE",
+          "#D3D6E3",
+          "#DBDEE9",
+          "#E4E6EF",
+          "#EDEFF4"
+        ]
+      },
+      "tones": {
+        "red": [
+          "#F38BA8",
+          "#E98BA5",
+          "#DE8BA2",
+          "#D38B9F",
+          "#C98B9C",
+          "#BF8B99",
+          "#B48A96",
+          "#AA8A93",
+          "#9F8A90"
+        ],
+        "orange": [
+          "#FAB387",
+          "#EFAF87",
+          "#E4AB88",
+          "#D8A788",
+          "#CDA388",
+          "#C29F89",
+          "#B79A89",
+          "#AC9689",
+          "#A09289"
+        ],
+        "yellow": [
+          "#F9E2AF",
+          "#EED9AB",
+          "#E3D0A8",
+          "#D8C8A4",
+          "#CDBFA0",
+          "#C2B69D",
+          "#B6AD99",
+          "#ABA495",
+          "#A09C91"
+        ],
+        "green": [
+          "#A6E3A1",
+          "#A3DA9F",
+          "#A0D19C",
+          "#9EC89A",
+          "#9BBF98",
+          "#98B695",
+          "#95AE93",
+          "#92A591",
+          "#909C8F"
+        ],
+        "cyan": [
+          "#94E2D5",
+          "#93D9CE",
+          "#92D0C6",
+          "#91C8BF",
+          "#90BFB7",
+          "#8FB6B0",
+          "#8EADA8",
+          "#8DA4A1",
+          "#8C9C99"
+        ],
+        "blue": [
+          "#89B4FA",
+          "#89B0EF",
+          "#89ACE4",
+          "#89A7D8",
+          "#89A3CD",
+          "#8A9FC2",
+          "#8A9BB7",
+          "#8A97AC",
+          "#8A92A0"
+        ],
+        "purple": [
+          "#CBA6F7",
+          "#C4A3EC",
+          "#BEA0E1",
+          "#B79ED6",
+          "#B19BCB",
+          "#AB98C1",
+          "#A495B6",
+          "#9E92AB",
+          "#9790A0"
+        ],
+        "magenta": [
+          "#F5C2E7",
+          "#EABCDE",
+          "#E0B7D4",
+          "#D5B1CB",
+          "#CAACC2",
+          "#C0A6B9",
+          "#B5A0AF",
+          "#AA9BA6",
+          "#9F959D"
+        ],
+        "neutral": [
+          "#A6ADC8",
+          "#A3AAC2",
+          "#A0A6BC",
+          "#9EA3B5",
+          "#9B9FAF",
+          "#989CA9",
+          "#9598A3",
+          "#92959D",
+          "#909196"
+        ]
+      },
+      "shades": {
+        "red": [
+          "#F38BA8",
+          "#DB7D97",
+          "#C26F86",
+          "#AA6176",
+          "#925365",
+          "#7A4654",
+          "#613843",
+          "#492A32",
+          "#311C22"
+        ],
+        "orange": [
+          "#FAB387",
+          "#E1A17A",
+          "#C88F6C",
+          "#AF7D5E",
+          "#966B51",
+          "#7D5A44",
+          "#644836",
+          "#4B3629",
+          "#32241B"
+        ],
+        "yellow": [
+          "#F9E2AF",
+          "#E0CB9E",
+          "#C7B58C",
+          "#AE9E7A",
+          "#958869",
+          "#7D7158",
+          "#645A46",
+          "#4B4435",
+          "#322D23"
+        ],
+        "green": [
+          "#A6E3A1",
+          "#95CC91",
+          "#85B681",
+          "#749F71",
+          "#648861",
+          "#537251",
+          "#425B40",
+          "#324430",
+          "#212D20"
+        ],
+        "cyan": [
+          "#94E2D5",
+          "#85CBC0",
+          "#76B5AA",
+          "#689E95",
+          "#598880",
+          "#4A716B",
+          "#3B5A55",
+          "#2C4440",
+          "#1E2D2B"
+        ],
+        "blue": [
+          "#89B4FA",
+          "#7BA2E1",
+          "#6E90C8",
+          "#607EAF",
+          "#526C96",
+          "#455A7D",
+          "#374864",
+          "#29364B",
+          "#1B2432"
+        ],
+        "purple": [
+          "#CBA6F7",
+          "#B795DE",
+          "#A285C6",
+          "#8E74AD",
+          "#7A6494",
+          "#66537C",
+          "#514263",
+          "#3D324A",
+          "#292131"
+        ],
+        "magenta": [
+          "#F5C2E7",
+          "#DDAFD0",
+          "#C49BB9",
+          "#AB88A2",
+          "#93748B",
+          "#7B6174",
+          "#624E5C",
+          "#4A3A45",
+          "#31272E"
+        ],
+        "neutral": [
+          "#A6ADC8",
+          "#959CB4",
+          "#858AA0",
+          "#74798C",
+          "#646878",
+          "#535764",
+          "#424550",
+          "#32343C",
+          "#212328"
+        ]
+      },
+      "extra": [
+        {
+          "group": "All 14 accents",
+          "note": "The full Mocha accent set, in Catppuccin's own order.",
+          "colors": [
+            {
+              "name": "rosewater",
+              "hex": "#F5E0DC"
+            },
+            {
+              "name": "flamingo",
+              "hex": "#F2CDCD"
+            },
+            {
+              "name": "pink",
+              "hex": "#F5C2E7"
+            },
+            {
+              "name": "mauve",
+              "hex": "#CBA6F7"
+            },
+            {
+              "name": "red",
+              "hex": "#F38BA8"
+            },
+            {
+              "name": "maroon",
+              "hex": "#EBA0AC"
+            },
+            {
+              "name": "peach",
+              "hex": "#FAB387"
+            },
+            {
+              "name": "yellow",
+              "hex": "#F9E2AF"
+            },
+            {
+              "name": "green",
+              "hex": "#A6E3A1"
+            },
+            {
+              "name": "teal",
+              "hex": "#94E2D5"
+            },
+            {
+              "name": "sky",
+              "hex": "#89DCEB"
+            },
+            {
+              "name": "sapphire",
+              "hex": "#74C7EC"
+            },
+            {
+              "name": "blue",
+              "hex": "#89B4FA"
+            },
+            {
+              "name": "lavender",
+              "hex": "#B4BEFE"
+            }
+          ]
+        },
+        {
+          "group": "Neutral ramp",
+          "note": "Every named neutral in Mocha, crust to text.",
+          "colors": [
+            {
+              "name": "crust",
+              "hex": "#11111B"
+            },
+            {
+              "name": "mantle",
+              "hex": "#181825"
+            },
+            {
+              "name": "base",
+              "hex": "#1E1E2E"
+            },
+            {
+              "name": "surface0",
+              "hex": "#313244"
+            },
+            {
+              "name": "surface1",
+              "hex": "#45475A"
+            },
+            {
+              "name": "surface2",
+              "hex": "#585B70"
+            },
+            {
+              "name": "overlay0",
+              "hex": "#6C7086"
+            },
+            {
+              "name": "overlay1",
+              "hex": "#7F849C"
+            },
+            {
+              "name": "overlay2",
+              "hex": "#9399B2"
+            },
+            {
+              "name": "subtext0",
+              "hex": "#A6ADC8"
+            },
+            {
+              "name": "subtext1",
+              "hex": "#BAC2DE"
+            },
+            {
+              "name": "text",
+              "hex": "#CDD6F4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

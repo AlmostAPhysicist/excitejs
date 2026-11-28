@@ -1,0 +1,456 @@
+{
+  "description": "Color Palettes: every palette's colors as JSON. Fetch colors/<id>.json for one palette; colors/llms.txt is a plain-text overview.",
+  "palettes": [
+    {
+      "id": "flexoki",
+      "name": "Flexoki",
+      "description": "Inky, paper-warm colors for prose and code, derived in Oklab.",
+      "author": "Steph Ango",
+      "license": "MIT",
+      "json": "colors/flexoki.json",
+      "page": "index.html#flexoki",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Light",
+          "kind": "light",
+          "bg": "#FFFCF0",
+          "tx": "#100F0F"
+        },
+        {
+          "key": "dark",
+          "name": "Dark",
+          "kind": "dark",
+          "bg": "#100F0F",
+          "tx": "#CECDC3"
+        }
+      ]
+    },
+    {
+      "id": "solarized",
+      "name": "Solarized",
+      "description": "The original color-science scheme: sixteen colors, mirrored light and dark.",
+      "author": "Ethan Schoonover",
+      "license": "MIT",
+      "json": "colors/solarized.json",
+      "page": "index.html#solarized",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Light",
+          "kind": "light",
+          "bg": "#FDF6E3",
+          "tx": "#586E75"
+        },
+        {
+          "key": "dark",
+          "name": "Dark",
+          "kind": "dark",
+          "bg": "#002B36",
+          "tx": "#93A1A1"
+        }
+      ]
+    },
+    {
+      "id": "selenized",
+      "name": "Selenized",
+      "description": "Solarized redesigned for higher contrast and clearer accents.",
+      "author": "Jan Warchoł",
+      "license": "MIT",
+      "json": "colors/selenized.json",
+      "page": "index.html#selenized",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Light",
+          "kind": "light",
+          "bg": "#FBF3DB",
+          "tx": "#3A4D53"
+        },
+        {
+          "key": "white",
+          "name": "White",
+          "kind": "light",
+          "bg": "#FFFFFF",
+          "tx": "#282828"
+        },
+        {
+          "key": "dark",
+          "name": "Dark",
+          "kind": "dark",
+          "bg": "#103C48",
+          "tx": "#CAD8D9"
+        },
+        {
+          "key": "black",
+          "name": "Black",
+          "kind": "dark",
+          "bg": "#181818",
+          "tx": "#DEDEDE"
+        }
+      ]
+    },
+    {
+      "id": "modus",
+      "name": "Modus Themes",
+      "description": "WCAG AAA throughout: at least 7:1 contrast for every text pairing.",
+      "author": "Protesilaos Stavrou",
+      "license": "GPL-3.0",
+      "json": "colors/modus.json",
+      "page": "index.html#modus",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Operandi",
+          "kind": "light",
+          "bg": "#FFFFFF",
+          "tx": "#000000"
+        },
+        {
+          "key": "otinted",
+          "name": "Operandi Tinted",
+          "kind": "light",
+          "bg": "#FBF7F0",
+          "tx": "#000000"
+        },
+        {
+          "key": "dark",
+          "name": "Vivendi",
+          "kind": "dark",
+          "bg": "#000000",
+          "tx": "#FFFFFF"
+        },
+        {
+          "key": "vtinted",
+          "name": "Vivendi Tinted",
+          "kind": "dark",
+          "bg": "#0D0E1C",
+          "tx": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "everforest",
+      "name": "Everforest",
+      "description": "Muted forest greens and warm text, in three contrast levels.",
+      "author": "sainnhe",
+      "license": "MIT",
+      "json": "colors/everforest.json",
+      "page": "index.html#everforest",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Light Medium",
+          "kind": "light",
+          "bg": "#FDF6E3",
+          "tx": "#5C6A72"
+        },
+        {
+          "key": "lhard",
+          "name": "Light Hard",
+          "kind": "light",
+          "bg": "#FFFBEF",
+          "tx": "#5C6A72"
+        },
+        {
+          "key": "lsoft",
+          "name": "Light Soft",
+          "kind": "light",
+          "bg": "#F3EAD3",
+          "tx": "#5C6A72"
+        },
+        {
+          "key": "dsoft",
+          "name": "Dark Soft",
+          "kind": "dark",
+          "bg": "#333C43",
+          "tx": "#D3C6AA"
+        },
+        {
+          "key": "dark",
+          "name": "Dark Medium",
+          "kind": "dark",
+          "bg": "#2D353B",
+          "tx": "#D3C6AA"
+        },
+        {
+          "key": "dhard",
+          "name": "Dark Hard",
+          "kind": "dark",
+          "bg": "#272E33",
+          "tx": "#D3C6AA"
+        }
+      ]
+    },
+    {
+      "id": "gruvbox",
+      "name": "Gruvbox",
+      "description": "Warm, earthy retro colors that stay distinguishable.",
+      "author": "Pavel Pertsev",
+      "license": "MIT",
+      "json": "colors/gruvbox.json",
+      "page": "index.html#gruvbox",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Light Medium",
+          "kind": "light",
+          "bg": "#FBF1C7",
+          "tx": "#3C3836"
+        },
+        {
+          "key": "lhard",
+          "name": "Light Hard",
+          "kind": "light",
+          "bg": "#F9F5D7",
+          "tx": "#3C3836"
+        },
+        {
+          "key": "lsoft",
+          "name": "Light Soft",
+          "kind": "light",
+          "bg": "#F2E5BC",
+          "tx": "#3C3836"
+        },
+        {
+          "key": "dsoft",
+          "name": "Dark Soft",
+          "kind": "dark",
+          "bg": "#32302F",
+          "tx": "#EBDBB2"
+        },
+        {
+          "key": "dark",
+          "name": "Dark Medium",
+          "kind": "dark",
+          "bg": "#282828",
+          "tx": "#EBDBB2"
+        },
+        {
+          "key": "dhard",
+          "name": "Dark Hard",
+          "kind": "dark",
+          "bg": "#1D2021",
+          "tx": "#EBDBB2"
+        }
+      ]
+    },
+    {
+      "id": "kanagawa",
+      "name": "Kanagawa",
+      "description": "Dim, desaturated tones from Hokusai's Great Wave.",
+      "author": "Tommaso Laurenzi (rebelot)",
+      "license": "MIT",
+      "json": "colors/kanagawa.json",
+      "page": "index.html#kanagawa",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Lotus",
+          "kind": "light",
+          "bg": "#F2ECBC",
+          "tx": "#545464"
+        },
+        {
+          "key": "dark",
+          "name": "Wave",
+          "kind": "dark",
+          "bg": "#1F1F28",
+          "tx": "#DCD7BA"
+        },
+        {
+          "key": "dragon",
+          "name": "Dragon",
+          "kind": "dark",
+          "bg": "#181616",
+          "tx": "#C5C9C5"
+        }
+      ]
+    },
+    {
+      "id": "rosepine",
+      "name": "Rosé Pine",
+      "description": "Soft, low-contrast hues, each with a documented job.",
+      "author": "Rosé Pine community",
+      "license": "MIT",
+      "json": "colors/rosepine.json",
+      "page": "index.html#rosepine",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Dawn",
+          "kind": "light",
+          "bg": "#FAF4ED",
+          "tx": "#464261"
+        },
+        {
+          "key": "moon",
+          "name": "Moon",
+          "kind": "dark",
+          "bg": "#232136",
+          "tx": "#E0DEF4"
+        },
+        {
+          "key": "dark",
+          "name": "Main",
+          "kind": "dark",
+          "bg": "#191724",
+          "tx": "#E0DEF4"
+        }
+      ]
+    },
+    {
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "description": "Soothing pastels in four flavours, with the widest app support.",
+      "author": "Catppuccin org",
+      "license": "MIT",
+      "json": "colors/catppuccin.json",
+      "page": "index.html#catppuccin",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Latte",
+          "kind": "light",
+          "bg": "#EFF1F5",
+          "tx": "#4C4F69"
+        },
+        {
+          "key": "frappe",
+          "name": "Frappé",
+          "kind": "dark",
+          "bg": "#303446",
+          "tx": "#C6D0F5"
+        },
+        {
+          "key": "macchiato",
+          "name": "Macchiato",
+          "kind": "dark",
+          "bg": "#24273A",
+          "tx": "#CAD3F5"
+        },
+        {
+          "key": "dark",
+          "name": "Mocha",
+          "kind": "dark",
+          "bg": "#1E1E2E",
+          "tx": "#CDD6F4"
+        }
+      ]
+    },
+    {
+      "id": "tokyonight",
+      "name": "Tokyo Night",
+      "description": "Neon-city indigos with bright, slightly cool accents.",
+      "author": "enkia; Neovim port by folke",
+      "license": "Apache-2.0 / MIT",
+      "json": "colors/tokyonight.json",
+      "page": "index.html#tokyonight",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Day",
+          "kind": "light",
+          "bg": "#E1E2E7",
+          "tx": "#3760BF"
+        },
+        {
+          "key": "storm",
+          "name": "Storm",
+          "kind": "dark",
+          "bg": "#24283B",
+          "tx": "#C0CAF5"
+        },
+        {
+          "key": "moon",
+          "name": "Moon",
+          "kind": "dark",
+          "bg": "#222436",
+          "tx": "#C8D3F5"
+        },
+        {
+          "key": "dark",
+          "name": "Night",
+          "kind": "dark",
+          "bg": "#1A1B26",
+          "tx": "#C0CAF5"
+        }
+      ]
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "description": "Arctic, north-bluish: sixteen low-saturation colors.",
+      "author": "Arctic Ice Studio (Sven Greb)",
+      "license": "MIT",
+      "json": "colors/nord.json",
+      "page": "index.html#nord",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Bright Ambiance",
+          "kind": "light",
+          "bg": "#ECEFF4",
+          "tx": "#2E3440"
+        },
+        {
+          "key": "dark",
+          "name": "Dark Ambiance",
+          "kind": "dark",
+          "bg": "#2E3440",
+          "tx": "#D8DEE9"
+        }
+      ]
+    },
+    {
+      "id": "alabaster",
+      "name": "Alabaster",
+      "description": "Minimal highlighting: color only where it carries meaning.",
+      "author": "Nikita Prokopov (tonsky)",
+      "license": "MIT",
+      "json": "colors/alabaster.json",
+      "page": "index.html#alabaster",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Light",
+          "kind": "light",
+          "bg": "#F7F7F7",
+          "tx": "#000000"
+        },
+        {
+          "key": "dark",
+          "name": "Dark",
+          "kind": "dark",
+          "bg": "#0E1415",
+          "tx": "#CECECE"
+        }
+      ]
+    },
+    {
+      "id": "hubble",
+      "name": "Hubble",
+      "description": "Warm cream paper and cool slate panels, with clear mid-chroma accents.",
+      "author": "Aryan",
+      "license": "",
+      "json": "colors/hubble.json",
+      "page": "index.html#hubble",
+      "themes": [
+        {
+          "key": "light",
+          "name": "Light",
+          "kind": "light",
+          "bg": "#FEFAF1",
+          "tx": "#1B1F29"
+        },
+        {
+          "key": "dark",
+          "name": "Dark",
+          "kind": "dark",
+          "bg": "#16130D",
+          "tx": "#D2D7E5"
+        }
+      ]
+    }
+  ]
+}
