@@ -18,6 +18,7 @@ interface Example {
     // element's top sits that far down the frame before capturing
     thumbnail_scroll?: string;
     thumbnail_width?: number; // capture window width (default 960), height at 16:10
+    thumbnail_full?: boolean; // capture the whole window, no crop to the content (canvas pages)
 }
 
 // src/examples/<slug>/thumbnail.webp, written by `npm run thumbnails`
@@ -25,6 +26,14 @@ const THUMBNAILS = import.meta.glob<string>("./examples/*/thumbnail.webp", { eag
 
 // Most interesting first: the default order
 const EXAMPLES: Example[] = [
+    {
+        slug: "particle-physics",
+        title: "Particle Physics",
+        description: "An introduction to the Standard Model: a pannable, zoomable map of the particles and forces drawn on the Pan & Zoom canvas, a history of the elementary particles from the electron to the Higgs (with a thought-bubble index that follows you), and explainers on color and the eight gluons, forces, neutrinos, the Higgs mechanism, spin and what lies beyond, plus a guide to particle names that follows one collision from the protons to the detector.",
+        tags: ["app", "guide", "scheduler", "explicit deps"],
+        level: 3,
+        thumbnail_full: true,
+    },
     {
         slug: "color-palettes",
         title: "Color Palettes",

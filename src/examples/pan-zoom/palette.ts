@@ -54,13 +54,31 @@ Reactor(() => {
     colors.value = read();
 }, { deps: [theme], initFn: true });
 
-// The viewer's pick: saved, and cross-faded where the browser can
-export function chooseTheme(next: Theme): void {
-    try { localStorage.setItem(STORAGE_KEY, next); } catch { }
+// What the viewer chose: a theme, or to follow the system
+export type ThemeChoice = Theme | "system";
+export const theme_choice = Observable<ThemeChoice>(savedTheme() ?? "system");
+
+function crossFade(next: Theme): void {
+    if (theme._value === next) return;
     const doc = document as Document & { startViewTransition?: (fn: () => void) => unknown };
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (doc.startViewTransition && !reduce) doc.startViewTransition(() => { theme.value = next; });
     else theme.value = next;
+}
+
+// The viewer's pick: saved, and cross-faded where the browser can
+export function chooseTheme(next: Theme): void {
+    try { localStorage.setItem(STORAGE_KEY, next); } catch { }
+    theme_choice.value = next;
+    crossFade(next);
+}
+
+// Light, dark, or back to following the system (forgets the saved pick)
+export function chooseThemeChoice(next: ThemeChoice): void {
+    if (next !== "system") { chooseTheme(next); return; }
+    try { localStorage.removeItem(STORAGE_KEY); } catch { }
+    theme_choice.value = "system";
+    crossFade(system_dark.matches ? "dark" : "light");
 }
 
 // Until the viewer picks, follow the system

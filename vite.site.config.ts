@@ -38,6 +38,17 @@ export default defineConfig({
                 "ising-model": resolve(__dirname, "src/examples/ising-model/index.html"),
                 "from-the-ground-up": resolve(__dirname, "src/examples/from-the-ground-up/index.html"),
                 "from-the-ground-up-docs": resolve(__dirname, "src/examples/from-the-ground-up/docs.html"),
+                "particle-physics": resolve(__dirname, "src/examples/particle-physics/index.html"),
+                "particle-physics-overview": resolve(__dirname, "src/examples/particle-physics/overview.html"),
+                "particle-physics-history": resolve(__dirname, "src/examples/particle-physics/history.html"),
+                "particle-physics-references": resolve(__dirname, "src/examples/particle-physics/references.html"),
+                "particle-physics-hadrons": resolve(__dirname, "src/examples/particle-physics/hadrons.html"),
+                "particle-physics-forces": resolve(__dirname, "src/examples/particle-physics/forces.html"),
+                "particle-physics-leptons": resolve(__dirname, "src/examples/particle-physics/leptons.html"),
+                "particle-physics-higgs": resolve(__dirname, "src/examples/particle-physics/higgs.html"),
+                "particle-physics-spin": resolve(__dirname, "src/examples/particle-physics/spin.html"),
+                "particle-physics-beyond": resolve(__dirname, "src/examples/particle-physics/beyond.html"),
+                "particle-physics-names": resolve(__dirname, "src/examples/particle-physics/names.html"),
             }
         }
     }

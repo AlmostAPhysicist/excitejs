@@ -1,0 +1,14 @@
+/* references.css: the numbered list of sources (main/references.ts) */
+.refs { list-style: none; margin: 8px 0 0; padding: 0; max-width: 860px; }
+.ref { display: grid; grid-template-columns: 2.6em 1fr; gap: 0 8px; padding: 9px 0 10px; border-top: 1px solid var(--line); scroll-margin-top: 90px; }
+.ref:first-child { border-top: 0; }
+.ref-n { font-variant-numeric: tabular-nums; color: var(--tx-3); text-align: right; padding-top: 1px; }
+.ref-body p { margin: 0; line-height: 1.45; }
+.ref-body i { color: var(--tx); }
+.ref-link { margin-left: 4px; font-size: 14px; overflow-wrap: anywhere; }
+.ref-note { font-size: 14.5px; color: var(--tx-2); margin-top: 3px !important; }
+.ref-cited { font-size: 13.5px; color: var(--tx-3); margin-top: 3px !important; }
+.ref-cited a { color: var(--tx-2); }
+/* the entry a citation link landed on */
+.ref:target { background: color-mix(in srgb, var(--yellow) 14%, transparent); box-shadow: -10px 0 0 color-mix(in srgb, var(--yellow) 14%, transparent); }
+.ref:target .ref-n { color: var(--tx); font-weight: 700; }

@@ -37,6 +37,7 @@ const examples = gallery.split(/(?=\bslug:\s*")/).slice(1).map(block => ({
     slug: block.match(/slug:\s*"([^"]+)"/)[1],
     scroll: (block.match(/thumbnail_scroll:\s*"([^"]+)"/) || [])[1],
     width: Number((block.match(/thumbnail_width:\s*(\d+)/) || [])[1]) || DEFAULT_WIDTH,
+    full: /thumbnail_full:\s*true/.test(block),
 })).filter(e => !only.length || only.includes(e.slug));
 
 const BROWSERS = [
@@ -140,7 +141,7 @@ async function contentClip() {
 }
 
 let failed = 0;
-for (const { slug, scroll, width } of examples) {
+for (const { slug, scroll, width, full } of examples) {
     VIEWPORT = { width, height: Math.round(width / 1.6) };
     await send("Emulation.setDeviceMetricsOverride", { ...VIEWPORT, deviceScaleFactor: 1, mobile: false });
     const url = `${SITE}src/examples/${slug}/index.html`;
@@ -158,7 +159,7 @@ for (const { slug, scroll, width } of examples) {
         if (!found.result?.result?.value) console.log(`  ${slug}: thumbnail_scroll selector ${selector} not found`);
         await sleep(500);
     }
-    const shot = await send("Page.captureScreenshot", { format: "webp", quality: QUALITY, clip: await contentClip() });
+    const shot = await send("Page.captureScreenshot", { format: "webp", quality: QUALITY, clip: full ? { x: 0, y: 0, ...VIEWPORT, scale: OUT_WIDTH / VIEWPORT.width } : await contentClip() });
     if (!shot.result?.data) { console.log(`✗ ${slug}: no screenshot`); failed++; continue; }
     // Leave the page first: a new file under src/ makes the dev server reload
     // open pages, which would race the next navigation

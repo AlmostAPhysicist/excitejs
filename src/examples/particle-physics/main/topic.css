@@ -1,0 +1,27 @@
+/* topic.css: the labs on the physics pages */
+:root { --c-r: var(--red); --c-g: var(--green); --c-b: var(--blue); }
+
+/* hadrons: build a hadron */
+.stepper { display: inline-flex; align-items: center; gap: 6px; }
+.stepper button { width: 28px; height: 28px; border: 1px solid var(--line); background: var(--bg); color: var(--tx); border-radius: 3px; cursor: pointer; font-size: 17px; line-height: 1; }
+.stepper button:hover { background: var(--ui); }
+.stepper output { min-width: 1.2em; text-align: center; font-weight: 700; }
+.cb-row { display: flex; flex-wrap: wrap; gap: 8px; min-height: 40px; align-items: center; margin: 10px 0 6px; }
+.cdot { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--c); color: #fff; font-style: italic; font-weight: 700; font-size: 17px; }
+.cdot.anti { background: transparent; border: 4px solid var(--c); color: var(--tx); }
+.cdot.glu { background: linear-gradient(90deg, var(--c1) 50%, transparent 50%); border: 3px solid var(--c2); }
+.cdot.grey { --c: var(--tx-3); }
+.cdot.grey.anti { border-color: var(--tx-3); }
+.cdot.grey.glu { --c1: var(--tx-3); --c2: var(--tx-3); }
+.cb-verdict { margin: 4px 0 0; }
+.cb-verdict .ok { color: var(--green); }
+.cb-verdict .no { color: var(--red); }
+
+/* hadrons: the gluon color–anticolor table */
+.gg { display: grid; grid-template-columns: 28px repeat(3, 64px); gap: 6px; align-items: center; margin: 10px 0; }
+.gg .gh { text-align: center; font-style: italic; color: var(--tx-2); }
+.gg .gc { position: relative; height: 46px; display: grid; place-items: center; border-radius: 3px;
+  background: linear-gradient(135deg, var(--c1) 0 50%, color-mix(in oklab, var(--c2) 35%, var(--bg)) 50% 100%); color: #fff; transition: opacity .3s, outline-color .3s; }
+.gg .gc i { font-weight: 700; text-shadow: 0 1px 2px rgba(0, 0, 0, .5); }
+.gg.su3 .gc.diag { opacity: .55; outline: 2px dashed var(--tx-2); outline-offset: 2px; }
+.gg-note { margin: 4px 0 0; }
